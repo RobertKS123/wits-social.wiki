@@ -2,6 +2,7 @@
   - [[Views]]
   - [[Meetings]]
   - [[Users]]
+  - [[Architecture]]
 
   
    
