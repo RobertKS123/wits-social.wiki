@@ -1,4 +1,6 @@
--[[Home]]
-   -[[Our Views]]
-   -[[Our Meetings]]
-   -[[User Stories]]
+- [[Home]]
+  - [[Views]]
+  - [[Meetings]]
+  - [[User Stories]]
+  
+   
