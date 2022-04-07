@@ -10,3 +10,12 @@ As a registered end user, I will enter my email address, so that I can follow th
 
 ## **EMAIL VERIFICATION**
 As a registering end user, I will access the link sent to my email, so that my account can be verified and registered on the system.
+
+# User Acceptance Tests
+## **LOGIN PAGE**
+
+## **REGISTER PAGE**
+
+## **FORGOT PASSWORD**
+
+## **EMAIL VERIFICATION
