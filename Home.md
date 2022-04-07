@@ -4,3 +4,4 @@ Welcome to the wits-social wiki!
 # Our Documentation
 - [Our Views](Views)
 - [Scrum Meeting Log](Meetings)
+- [User Stories](Users)
