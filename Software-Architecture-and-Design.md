@@ -11,5 +11,5 @@
 
 
 ## Software Design
-- Functional requirements received thus far includes registration, logins, and a forgot password facility.
+- Functional requirements received thus far includes registration, login, and a forgot password facility.
 - The client has requested that the above three use cases are implemented throughout the course of Sprint 1.
