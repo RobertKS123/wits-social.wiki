@@ -18,4 +18,4 @@ As a registering end user, I will access the link sent to my email, so that my a
 
 ## **FORGOT PASSWORD**
 
-## **EMAIL VERIFICATION
+## **EMAIL VERIFICATION**
