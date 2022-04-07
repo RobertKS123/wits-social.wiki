@@ -3,4 +3,4 @@ Welcome to the wits-social wiki!
 
 # Our Documentation
 - [Our Views](Views)
-- [Scrum](Daily Scrum and Meetings)
+- [Scrum Meeting Log](Meetings)
