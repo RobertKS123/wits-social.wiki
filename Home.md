@@ -5,4 +5,3 @@ Welcome to the wits-social wiki!
 - [Our Views](Views)
 - [Scrum Meeting Log](Meetings)
 - [User Stories](Users)
-- [Software Architecture](Software Architecture and Design)
