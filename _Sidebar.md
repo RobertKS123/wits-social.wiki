@@ -1,6 +1,6 @@
 - [[Home]]
   - [[Views]]
   - [[Meetings]]
-  - [[User Stories]]
+  - [[Users]]
   
    
