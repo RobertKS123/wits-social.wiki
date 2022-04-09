@@ -25,4 +25,7 @@ Given I am a registered end user, when I enter all relevant details, then I am r
 Given I am a registered end user, when I enter my email address, then I will be able to follow the necessary steps to reset my password.
 
 ## **EMAIL VERIFICATION**
+Given I am a registering end user, when I access the link sent to my email, then my account will be verified and registered on the system.
+
+## **PASSWORD HASHING**
 Given I am a registering end user, when I enter my personal data, then the system should safeguard and keep that data confidential.
