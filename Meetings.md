@@ -25,22 +25,22 @@ Requirements from client for Sprint 1:
 
 ## Daily Scrum Meetings
 
-# Mon 14 March 2022
+### Mon 14 March 2022
 •	Group members finalized
 •	Had a meeting with Tamlin to discuss details about the project
 •	Decided on a group name – Star Techies
 •	Each member voted for their own top 3 projects
 •	Group decided that Socrati will be Scrum Master
 
-# Tues 15 March 2022
+### Tues 15 March 2022
 •	Socrati sent in the list of our top 3 projects
 
-# Fri 18 March 2022
+### Fri 18 March 2022
 •	We got assigned our project – Wits Social
 •	We got assigned our client: Sedanzi Ramathaga – 2083519@students.wits.ac.za
 •	Organized our Sprint Planning Meeting on 22 March 2022
 
-# Mon 21 March 2022
+### Mon 21 March 2022
 
 Alan Burke:
 •	Joined Discord chat
@@ -74,7 +74,7 @@ Socrati Balassis:
 •	Joined Discord chat
 •	Plans to think of ideas to make app special
 
-# Wednesday 23 March
+### Wednesday 23 March
 
 Alan Burke:
 •	Researched which platforms will best be suited for this project
@@ -108,7 +108,7 @@ Socrati Balassis:
 o	Specifically where he would like us to store our database
 o	Specifically if he would like a mobile app or web application
 
-# Thursday 24 March
+### Thursday 24 March
 
 Alan Burke:
 •	Read about integrating html with JavaScript and bootstrap. 
@@ -146,7 +146,7 @@ Socrati Balassis:
 •	Researched where we should store our database on 
 
 
-# Friday 25 March
+### Friday 25 March
 
 •	The group had an in-person meeting to discuss the project after the lecture
 
@@ -176,7 +176,7 @@ Socrati Balassis:
 •	
 
 
-# Monday 28 March
+### Monday 28 March
 
 We had an online meeting today
 
@@ -214,7 +214,7 @@ Socrati Balassis:
 •	 
 
 
-# Tuesday 29 March
+### Tuesday 29 March
 
 Alan Burke:
 •	Setup 000Webost
@@ -245,7 +245,7 @@ Socrati Balassis:
 •	Watched tutorials on how to code on JavaScript
 
 
-# Wednesday 30 March
+### Wednesday 30 March
 Alan Burke:
 •	Watched tutorials on how to create widgets
 
@@ -278,7 +278,7 @@ Socrati Balassis:
 •	 
 
 
-# Thursday 31 March
+### Thursday 31 March
 
 We all decided to have a meeting on Monday 4 April in person
 
@@ -311,7 +311,7 @@ Socrati Balassis:
 •	 
 
 
-# Friday 1 April
+### Friday 1 April
 
 
 Alan Burke:
@@ -341,7 +341,7 @@ Sean Terespolsky:
 Socrati Balassis:
 •	 
  
-# Monday 4 April
+### Monday 4 April
 
 Held an in-person meeting today
 
@@ -374,7 +374,7 @@ Socrati Balassis:
 •	 
 
 
-# Tuesday 5 April
+### Tuesday 5 April
 
 Alan Burke:
 •	Looked at his past projects DB structure for user info and at using react with vs code. 
@@ -404,7 +404,7 @@ Sean Terespolsky:
 Socrati Balassis:
 •	 
  
-# Wednesday 6 April
+### Wednesday 6 April
 
 Had a meeting today
 
@@ -435,7 +435,7 @@ Socrati Balassis:
 •	 Continued working on user stories and looking into the Wiki on GitHub
 •	
  
-# Thursday 7 April
+### Thursday 7 April
 
 Alan Burke:
 •	Added a Software Architecture and Design page to the wiki in the GitHub repo. 
@@ -465,7 +465,7 @@ Socrati Balassis:
 •	 Entered all the user stories on the wiki page on GitHub
 
  
-# Friday 8 April
+### Friday 8 April
 
 Alan Burke:
 •	Today I created a php config file on the server and a login script that can be called from the front-end to determine whether a login is valid. 
@@ -497,7 +497,7 @@ Socrati Balassis:
 •	 
 
 
-# Saturday 9 April
+### Saturday 9 April
 
 Alan Burke:
 •	Worked on the views – physical view
