@@ -12,13 +12,17 @@ As a registered end user, I will enter my email address, so that I can follow th
 As a registering end user, I will access the link sent to my email, so that my account can be verified and registered on the system.
 
 ## **PASSWORD HASHING**
-AS a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential
+AS a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential.
 
 # User Acceptance Tests
 ## **LOGIN PAGE**
+Given I am a registered end user, when I enter my login credentials, then I am able to access the system.
 
 ## **REGISTER PAGE**
+Given I am a registered end user, when I enter all relevant details, then I am registered for the system.
 
 ## **FORGOT PASSWORD**
+Given I am a registered end user, when I enter my email address, then I will be able to follow the necessary steps to reset my password.
 
 ## **EMAIL VERIFICATION**
+Given I am a registering end user, when I enter my personal data, then the system should safeguard and keep that data confidential.
