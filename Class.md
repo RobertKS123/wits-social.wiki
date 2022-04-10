@@ -1,5 +1,1 @@
-# Register
-
-# Login
-
-# Forgot Password
+ 
