@@ -1,1 +1,3 @@
- 
+##  Component Diagram
+
+![](C:\Users\theal\Documents\WITS\2022\SEMESTER_1\SD_COMS3009A\SD PROJECT\SPRINT 1\DIAGRAMS\COMPONENT_DIAGRAM.PNG)
