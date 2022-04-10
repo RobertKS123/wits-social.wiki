@@ -2,6 +2,7 @@
 ![REGISTRATION_ACTIVITY_DIAGRAM](https://user-images.githubusercontent.com/85442911/162616251-456d367a-b4c0-4fbc-9dad-d86b891cacdb.PNG)
 
 # Login
-[Login.pdf](https://github.com/RobertKS123/wits-social/files/8458860/Login.pdf)
+![LOGIN_ACTIVITY_DIAGRAM](https://user-images.githubusercontent.com/85442911/162616274-8f50a0b6-7ec5-433c-82dd-9931872c74b9.PNG)
+
 
 # Forgot Password
