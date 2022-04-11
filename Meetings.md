@@ -627,8 +627,8 @@ We showed a mock-up login page
 * Login and signup page Using HTML
 
 ### Part of project that is still "in-the-works":
-* Email verification
-* Confirm password
+* Email verification using react and PHP
+* Confirm password using react and PHP
 * Link react to PHP files
 * Code signup and login page using react
 
