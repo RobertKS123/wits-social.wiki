@@ -590,7 +590,48 @@ We showed a mock-up login page
 •	For next sprint, he wants a working product
 
 ## Sprint Retrospective Meeting
+
+### Before Marking Meeting
+
+* We started off slwoly.
+* In the beginning, we were unsure which program we were going to use for this project.
+* We took time to research each platform in order to pick the best one
+* In the beginning, we took time to get to know one another and all of our strengths 
+* After the sprint planning meeting, the client was not specific which platform too use, so we decided that html was the way to go because the client requested a link in order to use the app
+* We got a working html link to the app which links to all php files
+* At the sprint review, the client requested that we use react to code the app
+* We have a working html project, but now we have started to code on react. 
+
+#### What went well:
+* Our scrum planning went well
+* Our communication was good
+* Each member helped other members when help was needed
+* We delegated well but could be imporved
+
+#### What can be improved on:
+* We can delegate tasks better using project page.
+* We will divide the group better into operate work teams according to their strengths
+* Work velocity - assigning times to each task and getting them done on time
+* Prioritisation of certain tasks
+
+### After Marking Meeting
+
 ## Backlog Refinement
+
+### Part of project that is complete:
+* PHP files
+* Database set-up
+* Most UML diagrams
+* All user stories and user-acceptance-tests
+* Github repo, wiki page, project and circle CI
+* Login and signup page Using HTML
+
+### Part of project that is still "in-the-works":
+* Email verification
+* Confirm password
+* Link react to PHP files
+* Code signup and login page using react
+
 # Sprint 2
 ## Sprint Planning Meeting
 ## Daily Scrum Meetings
