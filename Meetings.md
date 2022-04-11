@@ -24,7 +24,8 @@ Requirements from client for Sprint 1:
 •	The client recommends using a web app
 
 ## Daily Scrum Meetings
-[SCRUM IN A GLANCE.pdf](https://github.com/RobertKS123/wits-social/files/8463153/SCRUM.IN.A.GLANCE.pdf)
+[SCRUM IN A GLANCE.pdf](https://github.com/RobertKS123/wits-social/files/8463215/SCRUM.IN.A.GLANCE.pdf)
+Link to view all recordings of online meetings - https://drive.google.com/drive/folders/15F5iaOU8JcZs_yL6LFjG1b1lAMwVFMWf?usp=sharing
 
 ### Mon 14 March 2022
 •	Group members finalized
