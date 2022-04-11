@@ -148,32 +148,31 @@ Socrati Balassis:
 
 ### Friday 25 March
 
-•	The group had an in-person meeting to discuss the project after the lecture
+The group had an in-person meeting to discuss the project after the lecture
 
 Alan Burke:
-•	 
+•	 Watched videos on flutter and dart
 
 Alexandros Papademetriou:
-•	 
+•	 Watched videos on flutter and dart
 
 Chad Rayd:
-•	
+•	Watched videos on flutter and dart
 
 Hlamolo Mhlanga:
 •	 Watched tutorials on how to use Adobe xd.
-•	
 
 Nyengerai Blessed:
-•	 
+•	 Watched videos on flutter and dart
 
 Robert Shwarz:
-•	 
+•	 Watched videos on flutter and dart
 
 Sean Terespolsky:
-•	 
+•	 Watched videos on flutter and dart
 
 Socrati Balassis:
-•	
+•	Watched videos on flutter and dart
 
 
 ### Monday 28 March
@@ -186,14 +185,14 @@ Alan Burke:
 •	Researched about 000WebHost to store database on
 
 Alexandros Papademetriou:
-•	 
+•	 Installed dart and flutter on laptop
 
 Chad Rayd:
 •	Created a googled drive to store all our documents on until GitHub is fully functional 
 •	Started to create a document with all our daily scrums on 
 
 Hlamolo Mhlanga:
-•	 
+•	 Started to install dart and flutter on laptop
 
 Nyengerai Blessed:
 •	 Started to create user stories
@@ -208,10 +207,10 @@ Robert Shwarz:
 
 
 Sean Terespolsky:
-•	 
+•	 Reviewed past notes on php and databases.
 
 Socrati Balassis:
-•	 
+•	 Reviewed past notes on php and databases.
 
 
 ### Tuesday 29 March
@@ -220,25 +219,24 @@ Alan Burke:
 •	Setup 000Webost
 
 Alexandros Papademetriou:
-•	 
+•	Researched how to use flutter to try and code a login and signup page
 
 Chad Rayd:
-•	 
+•	 Watched tutorials on flutter and dart
 
 Hlamolo Mhlanga:
 •	 Used sololearn to teach myself how to code using JavaScript. I also installed vscode.
 
 Nyengerai Blessed:
 •	 Finished installing VSCode, Flutter and Dart on my PC and laptop. 
-•	
+
 
 Robert Shwarz:
-•	 
+•	Researched how to use flutter try code a login and signup page
 
 Sean Terespolsky:
 •	Finished installing VSCode, Flutter and Dart on my PC and laptop. 
 •	Started on some basic structure for our database, mainly just for the login/registration page.
-•	
 
 Socrati Balassis:
 •	 Carried on creating user stories
@@ -409,10 +407,10 @@ Socrati Balassis:
 Had a meeting today
 
 Alan Burke:
-•	
+•	Started coding using bootstrap and html
 
 Alexandros Papademetriou:
-•	 
+•	Looked into email authentication using php and going to continue tomorrow
 
 Chad Rayd:
 •	Going to edit the scrum document and upload it to our GitHub wiki page once that is up and running.
@@ -426,14 +424,13 @@ Nyengerai Blessed:
 •	Looked into email authentication using php and going to continue tomorrow
 
 Robert Shwarz:
-•	 
+•	 Carried on coding using react and vs code
 
 Sean Terespolsky:
 •	Begun looking into password encryption and trying to implement a forgot password button.
 
 Socrati Balassis:
 •	 Continued working on user stories and looking into the Wiki on GitHub
-•	
  
 ### Thursday 7 April
 
@@ -442,7 +439,8 @@ Alan Burke:
 •	Also created a table for end users on the server
 
 Alexandros Papademetriou:
-•	 
+•	 Watched tutorials on how to use react with php
+•	Started roughly planning UAT
 
 Chad Rayd:
 •	Continued editing our scrum document. 
@@ -474,7 +472,7 @@ Alan Burke:
 
 
 Alexandros Papademetriou:
-•	 
+•	 Started working on UAT
 
 Chad Rayd:
 •	Started to try and code php and integrate it with the app.
@@ -484,17 +482,18 @@ Hlamolo Mhlanga:
 •	Sean and I have decided to both implement the forgot password using my front I have coded.
 
 Nyengerai Blessed:
-•	 
+•	 Started working on UML Diagrams 
 
 Robert Shwarz:
-•	 
+•	 Carried on coding login and signup page on vs code using react
 
 Sean Terespolsky:
-•	Found great resources to help me get started on password encryption and forgot password.
+•	Found great resources to help get started on password encryption and forgot password.
 •	Started to integrate it with the code today but will carry on tomorrow 
 
 Socrati Balassis:
-•	 
+•	 Started working on UML Diagrams 
+
 
 
 ### Saturday 9 April
@@ -503,26 +502,25 @@ Alan Burke:
 •	Worked on the views – physical view
 
 Alexandros Papademetriou:
-•	 Started working on UAT
+•	Carried on working on UAT
 
 Chad Rayd:
-•	 
+•	 Carried on trying to code php and integrate it with the app
 
 Hlamolo Mhlanga:
-•	 
+•	Watched tutorials on how to use react. 
 
 Nyengerai Blessed:
-•	Worked on the views – logical view
-•	 
+•	Carried on working on the views – logical view
 
 Robert Shwarz:
-•	 
+•	 Integrated Circle CI with GitHub
 
 Sean Terespolsky:
 •	 Worked on the views – sequence diagrams
 
 Socrati Balassis:
-•	 
+•	 Carried on working on UML diagrams 
 
 
 ## Sprint Review Meeting
