@@ -526,6 +526,65 @@ Socrati Balassis:
 
 
 ## Sprint Review Meeting
+
+### General meeting sum-up:
+Started by showing our client our GitHub account with the repository, wiki and project page.
+
+We started explaining the user stories to the client as well as the user acceptance tests.
+
+We then showed some UML diagrams.
+
+We started explaining our react app
+-	Navbar
+-	Home page / landing page
+-	Login Page
+-	Signup Page
+
+Landing page is where you can login and register.
+-	If already signed-up, the app will direct you to the login page
+-	If not already signed-up, the app will direct you to the signup page
+
+The client suggested that we log in with email password
+-	This will serve as the unique id in the backend of the app.
+
+We explained that backend scripts of working but we have not yet linked them to the react app
+
+We explained that we have decided to use 000webhost
+-	We have made 1 table to store end-users’ information
+-	End-user’s id is auto-generated and it’s the unique id 
+-	Email and username must be unique 
+-	Password is hashed
+
+SALTING – you add random keys to password before hashing it in order to make password more robust. The client suggested that we don’t need it for this project due to the scale of the project. 
+
+We continued to show the server files / backend scripts
+Signup:
+-	Requests email, username and password. 
+-	Email and username must be unique (and are available)
+-	Email available – will return a string either “available” or “not available”
+
+With email availability:
+-	 You would want to code this inside vs code
+-	Snake bar / pop up/ text under input should be used in order to alert the user
+-	We must add an error pop-up to see if all the fields are filled in
+-	We should do email validation inside the code (on the front end)
+-	Keep what we have on the php
+-	Also check if password and confirm password are equal
+-	Look into how to send an email in php or react
+-	Send a random generated code in email – 6 or 5. Numbers only or numbers and alphabets
+-	Then a popup on front end where user will fill in code from email
+-	Then check if number is the same
+
+We showed a mock-up login page 
+-	We explained that this is a general frame
+-	We explained that it is working
+
+### Client’s thoughts:
+•	Sedanzi likes what he sees 
+•	But would prefer more
+•	Wants more things tied up together 
+•	For next sprint, he wants a working product
+
 ## Sprint Retrospective Meeting
 ## Backlog Refinement
 # Sprint 2
