@@ -24,6 +24,7 @@ Requirements from client for Sprint 1:
 •	The client recommends using a web app
 
 ## Daily Scrum Meetings
+[SCRUM IN A GLANCE.pdf](https://github.com/RobertKS123/wits-social/files/8463153/SCRUM.IN.A.GLANCE.pdf)
 
 ### Mon 14 March 2022
 •	Group members finalized
@@ -340,7 +341,6 @@ Sean Terespolsky:
 
 Socrati Balassis:
 •	 Started coding on VSCode using flutter
-<img width="542" alt="Screenshot 2022-03-28 at 15 09 16" src="https://user-images.githubusercontent.com/101271951/162720517-6ce39b39-de2b-4503-a913-9c87d28cb164.png">
 
  
 ### Monday 4 April
