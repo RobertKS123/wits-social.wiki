@@ -282,7 +282,7 @@ Socrati Balassis:
 We all decided to have a meeting on Monday 4 April in person
 
 Alan Burke:
-•	
+•	Researched into flutter and using it with PHP
 
 Alexandros Papademetriou:
 •	Researched and watch tutorials on JavaScript and flutter and I revised PHP work from last year
@@ -292,22 +292,23 @@ Chad Rayd:
 •	Made emphasis that we should get started on the coding portion of the project
 
 Hlamolo Mhlanga:
-•	 
+•	 Watched some tutorials
 
 Nyengerai Blessed:
-•	Today I watched some tutorials
+•	Watched some tutorials
 •	Struggled with understanding the language 
 
 Robert Shwarz:
-•	Researched into flutter and 
+•	Researched into flutter 
 •	Started setting up the project for web based development. 
 -	flutter uses a language called dart, some C and C++ can also be used (but this will require setup so I will only try to set it up if it is very important ) there is a npm library to code in javascript and it will compiled to be the same as anything written in dart
 
 Sean Terespolsky:
-•	 
+•	 Watched some tutorials
 
 Socrati Balassis:
-•	 
+•	 Carried on doing backlog requirements 
+
 
 
 ### Friday 1 April
@@ -320,25 +321,27 @@ Alan Burke:
 
 
 Alexandros Papademetriou:
-•	 
+•	 Started coding on VSCode using flutter
 
 Chad Rayd:
-•	 
+•	 Carried on coding on VSCode using flutter
 
 Hlamolo Mhlanga:
-•	 
+•	 Edited the backlog requirements
 
 Nyengerai Blessed:
-•	 
+•	 Continued watching tutorials in order to understand the language better
 
 Robert Shwarz:
-•	 
+•	Started coding on VSCode using flutter
 
 Sean Terespolsky:
-•	 
+•	 Started creating PHP files
 
 Socrati Balassis:
-•	 
+•	 Started coding on VSCode using flutter
+<img width="542" alt="Screenshot 2022-03-28 at 15 09 16" src="https://user-images.githubusercontent.com/101271951/162720517-6ce39b39-de2b-4503-a913-9c87d28cb164.png">
+
  
 ### Monday 4 April
 
