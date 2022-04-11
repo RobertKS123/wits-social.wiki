@@ -248,7 +248,7 @@ Alan Burke:
 •	Watched tutorials on how to create widgets
 
 Alexandros Papademetriou:
-•	 
+•	 Started creating backlog requirements
 
 Chad Rayd:
 •	 Watched videos of using futter and PHP to create our app
@@ -267,13 +267,14 @@ Nyengerai Blessed:
 •	 Continued watching tutorials on JavaScript
 
 Robert Shwarz:
-•	 
+•	Watched tutorials on how to create widgets
+•	Started to create a flutter app
 
 Sean Terespolsky:
 •	Continued with tutorials today, mainly with how to use flutter and with how to connect our MySQL database to our application. 
 
 Socrati Balassis:
-•	 
+•	 Started creating backlog requirements
 
 
 ### Thursday 31 March
@@ -344,17 +345,17 @@ Socrati Balassis:
 Held an in-person meeting today
 
 Alan Burke:
-•	
+•	Started to set up initial files for react
 
 Alexandros Papademetriou:
-•	 
+•	 Researched how to use javascript, vs code and react all together
 
 Chad Rayd:
 •	Researched how to use javascript, vs code and react on a mac. 
 •	Tomorrow will watch videos on how to create login and signup page
 
 Hlamolo Mhlanga:
-•	 
+•	 Downloaded Git
 
 Nyengerai Blessed:
 •	 Researched how to send email verification link/email to the user
@@ -362,14 +363,14 @@ Nyengerai Blessed:
 
 
 Robert Shwarz:
-•	 
+•	 Researched how to create a login and signup page using react
 
 Sean Terespolsky:
 •	Will start working on some PHP and SQL from tomorrow 
 •	Looked through some online tutorials about implementing email verification
 
 Socrati Balassis:
-•	 
+•	 Sent all resources on google drive about react 
 
 
 ### Tuesday 5 April
@@ -377,30 +378,30 @@ Socrati Balassis:
 Alan Burke:
 •	Looked at his past projects DB structure for user info and at using react with vs code. 
 •	Tomorrow will start implementing login and forgot password
-•	
 
 Alexandros Papademetriou:
-•	 
+•	 Downloaded Git
 
 Chad Rayd:
-•	 
+•	 Started to code login page using react
 
 Hlamolo Mhlanga:
 •	Began coding the login page using react
 
 Nyengerai Blessed:
-•	 Installed git and tomorrow 
+•	Installed git 
 •	Started with the php code for email verification
 
 Robert Shwarz:
-•	 
+•	 Started to code signup page using react
 
 Sean Terespolsky:
 •	Looked through all his previous backend code today 
 •	Started going through react login forms and seeing what will suit us best
 
 Socrati Balassis:
-•	 
+•	 Downloaded Git
+	 
  
 ### Wednesday 6 April
 
