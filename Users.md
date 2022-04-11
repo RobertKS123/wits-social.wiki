@@ -1,18 +1,25 @@
 # User Stories
 ## **LOGIN PAGE**
 As a registered end user, I will enter my login credentials, so that I can access the system.
+Task: Create login page
 
 ## **REGISTER PAGE**
 As an unregistered end user, I will enter all relevant details needed, so that I can register for the system.
+Task: Create registration page
 
 ## **FORGOT PASSWORD**
 As a registered end user, I will enter my email address, so that I can follow the necessary steps to reset my password.
+Task: Create a PHP file in order to reset password
+Task: Create react code in order to send new password to database
 
 ## **EMAIL VERIFICATION**
 As a registering end user, I will access the link sent to my email, so that my account can be verified and registered on the system.
+Task: Create react code in order to send email verification code to user's email
+Task: Create a textbox in code in order to check if email verification code matches with what was sent
 
 ## **PASSWORD HASHING**
 AS a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential.
+Task: Hash all the passwords that are on the database
 
 # User Acceptance Tests
 ## **LOGIN PAGE**
