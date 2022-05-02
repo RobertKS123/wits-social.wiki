@@ -16,5 +16,6 @@
 
 ## Database Structure
 - The following Entity Relationship Diagram gives a broad overview of how data will be structured within the MySQL Database:
+
 ![sprint_2 drawio](https://user-images.githubusercontent.com/85442911/166263796-10a0bd07-1a48-4d17-8767-2984397de8ab.png)
 
