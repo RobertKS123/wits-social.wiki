@@ -18,8 +18,24 @@ Task: Create react code in order to send email verification code to user's email
 Task: Create a textbox in code in order to check if email verification code matches with what was sent
 
 ## **PASSWORD HASHING**
-AS a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential.
+As a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential.
 Task: Hash all the passwords that are on the database
+
+## **AUDIO UPLOAD**
+As a registered end user, I want to be able to upload my audio file so that I can share my content with other users.
+
+## **USER COMMENTS** 
+As a registered end user, I want to be able to comment on any audio file so that I can share my thoughts with other users.
+
+## **COMMENT NAVIGATION** 
+As a registered end user, I want to be able to navigate the comments section of a post so that I can see other people's comments.
+
+## **SCROLLING**
+As a registered end user, I want to be able to scroll through my feed so that I can view other users' content.
+
+## **PLAY/PAUSE** 
+As a registered end user, I want to be able to play and pause audio so that I can control when I listen to the podcast audio.
+
 
 # User Acceptance Tests
 ## **LOGIN PAGE**
