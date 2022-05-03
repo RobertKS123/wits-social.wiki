@@ -36,6 +36,9 @@ As a registered end user, I want to be able to scroll through my feed so that I 
 ## **PLAY/PAUSE** 
 As a registered end user, I want to be able to play and pause audio so that I can control when I listen to the podcast audio.
 
+## **LIKES**
+As a registered end user, I want to be able to like a podcast so that I can support fellow content creators and show what content interests me.
+
 
 # User Acceptance Tests
 ## **LOGIN PAGE**
