@@ -55,3 +55,21 @@ Given I am a registering end user, when I access the link sent to my email, then
 
 ## **PASSWORD HASHING**
 Given I am a registering end user, when I enter my personal data, then the system should safeguard and keep that data confidential.
+
+## **AUDIO UPLOAD**
+Given I am a registered end user, when I upload audio files, then I am able to share my content with other users.
+
+## **USER COMMENTS**
+Given I am a registered end user, when I comment on an audio file, then I will be able to share my thoughts with other users.
+
+## **COMMENT NAVIGATION**
+Given I am a registered end user, when I navigate through the comment section, then I’ll be able to see other users comments.
+
+## **SCROLLING**
+Given I am a registered end user, when I scroll through my feed, then I’ll be able to view other users content.
+
+## **PLAY/PAUSE**
+Given I am a registered end user, when I press the play or pause button, then I’ll be able to control when I listen to the podcast.
+
+## **LIKES**
+Given I am a registered end user, when I press the like button, then I can show support to other content creators and show what content interests me.
