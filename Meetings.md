@@ -654,6 +654,7 @@ comments section.
 ## Daily Scrum Meetings
 
 Note: There were many public holidays during this sprint as well as mid-term break.
+Link to all recordings of meetings: https://drive.google.com/drive/folders/1lfosvtOo_uoMF6wKz2gAhVbNWXUXWGh8?usp=sharing
 
 ### Wednesday 20 April:
 
