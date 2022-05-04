@@ -633,20 +633,374 @@ We showed a mock-up login page
 * Code signup and login page using react
 
 # Sprint 2
+
 ## Sprint Planning Meeting
+DATE: 14 April 2022
+
+NOT a facebook/Instagram copy.
+* Focus on getting the figma structure down.
+* Title + Profile pic + background banner.
+* Can download icons as shown in Figma .
+* Description of podcast beneath the podcast title.
+* Adding comments is not main focus this sprint.
+* Comments should show the time that they are posted – but for now just a general
+comments section.
+* This sprint should have working audio with play button and fast forward and rewind buttons.
+* Picture is the profile pic of the user who uploaded the podcast.
+* As user signs in, podcasts should be scrollable.
+* Sprint 2 – primarily the home screen.
+* Profile pic + background banner is specific to the user that uploaded the podcast.
+
 ## Daily Scrum Meetings
+
+Note: There were many public holidays during this sprint as well as mid-term break.
+
+### Wednesday 20 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Thursday 21 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Friday 22 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Monday 25 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Tuesday 26 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Thursday 28 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Friday 29 April:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Tuesday 3 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Wednesday 4 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Thursday 5 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Friday 6 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
 ## Sprint Review Meeting
+
 ## Sprint Retrospective Meeting
+
 ## Backlog Refinement
+
 # Sprint 3
+
 ## Sprint Planning Meeting
+
 ## Daily Scrum Meetings
+
 ## Sprint Review Meeting
+
 ## Sprint Retrospective Meeting
+
 ## Backlog Refinement
+
 # Sprint 4
+
 ## Sprint Planning Meeting
+
 ## Daily Scrum Meetings
+
 ## Sprint Review Meeting
+
 ## Sprint Retrospective Meeting
+
 ## Backlog Refinement
+
