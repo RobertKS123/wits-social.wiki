@@ -680,7 +680,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began watching some React JS tutorials.
 
 Socrati Balassis:
 * 
@@ -709,7 +709,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with React tutorials.
 
 Socrati Balassis:
 * 
@@ -738,7 +738,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Could not work today due to religious reasons.
 
 Socrati Balassis:
 * 
@@ -767,7 +767,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began creating the Figma representation of our UI.
 
 Socrati Balassis:
 * 
@@ -796,7 +796,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with Figma and researched how to export Figma to CSS.
 
 Socrati Balassis:
 * 
@@ -827,7 +827,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Carried on with Figma.
 
 Socrati Balassis:
 * 
@@ -856,7 +856,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Finished with the overall layout of Figma, now looking to clean up the UI.
 
 Socrati Balassis:
 * 
@@ -890,7 +890,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Finished with Figma, began trying to help other with their tasks.
 
 Socrati Balassis:
 * 
@@ -920,7 +920,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began attempting to create changes off of Chad's branch.
 
 Socrati Balassis:
 * 
@@ -949,7 +949,7 @@ Robert Shwarz:
 * 
 
 Sean Terespolsky:
-* 
+*
 
 Socrati Balassis:
 * 
