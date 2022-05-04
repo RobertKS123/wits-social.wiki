@@ -802,6 +802,8 @@ Socrati Balassis:
 
 ### Thursday 28 April:
 
+Held a meeting on Microsoft Teams
+
 Alan Burke:
 * 
 
@@ -858,7 +860,11 @@ Sean Terespolsky:
 Socrati Balassis:
 * 
 
+### Monday 2 May:
+Held a meeting on Microsoft Teams
+
 ### Tuesday 3 May:
+Held a meeting on Microsoft Teams
 
 Alan Burke:
 * 
