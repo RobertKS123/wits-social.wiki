@@ -664,7 +664,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Watched tutorials about react and PHP
 
 Hlamolo Mhlanga:
 * 
@@ -693,7 +693,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Watched tutorials about react and PHP
 
 Hlamolo Mhlanga:
 * 
@@ -722,7 +722,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Started coding profile page
 
 Hlamolo Mhlanga:
 * 
@@ -751,7 +751,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the profile page
 
 Hlamolo Mhlanga:
 * 
@@ -780,7 +780,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the profile page
 
 Hlamolo Mhlanga:
 * 
@@ -809,7 +809,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the profile page
 
 Hlamolo Mhlanga:
 * 
@@ -838,7 +838,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Started coding the home page 
 
 Hlamolo Mhlanga:
 * 
@@ -867,7 +867,8 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on editing the home page 
+* Coded a landing page in react
 
 Hlamolo Mhlanga:
 * 
@@ -896,7 +897,8 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the home page
+* Edited the wiki page
 
 Hlamolo Mhlanga:
 * 
