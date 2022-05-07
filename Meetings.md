@@ -674,7 +674,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Watched youtube tutorials on how to use react to build a webapp.
 
 Robert Shwarz:
 * 
@@ -703,7 +703,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Used some more materials from w3School to learn react.
 
 Robert Shwarz:
 * 
@@ -732,7 +732,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Started coding the forgot password page.
 
 Robert Shwarz:
 * 
@@ -761,7 +761,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Looked into how to send an email to reset the password via the server.
 
 Robert Shwarz:
 * 
@@ -790,7 +790,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Carried on working on the front-end in resetting password.
 
 Robert Shwarz:
 * 
@@ -821,7 +821,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Carried on working on forgot/reset password.
 
 Robert Shwarz:
 * 
@@ -850,7 +850,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Completed the front end for password reset/forgot.
 
 Robert Shwarz:
 * 
