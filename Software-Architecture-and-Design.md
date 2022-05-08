@@ -26,7 +26,41 @@ The following segment gives an overview of the entire system to date (as of spri
 - **AUDIO** is responsible for making the audio of the podcast available to the end user.
 - **COMMENT** is responsible for displaying all comments for a particular podcast. (Contrasted to TikTok where there exists a comments section for each video).
 
+## Landing Page
+* When the user first enters the website url, they will be open the LANDING PAGE. They will be presented with 2 options - either click the SIGNUP button or LOGIN BUTTON.
+* The signup button will take the user to the signup page
+* The login button will take the user to the login page 
 
+## Signup Page
+* On this page, the user will be able to fill in their information in order to register themselves as  user for our app and therefore will be able to use our app
+* The information that they need to provide is:
+1. A username
+2. An email address
+3. A password (it must be between 8-24 characters. It must include an uppercase letter, a number and a special character).
+4. A confirm password that matches the previous password
+* Once the user has filled in all this information, when clicking the SIGN UP button, it posts all of this information to the database
+* After clicking the button, the user will be taken to the home page
+* If the user by mistake clicked the signup button on the landing page but is already a registered user, there is a LOGIN button. If the user presses this button, they will be taken into the login page 
+
+## Login Page
+* On this page, an already registered user will be able to login to the app and therefore be able to use it.
+* The information that the user will need to provide us is:
+1. Their email address 
+2. Their password
+* If the username and password match, and they click the LOGIN button, then the user will be taken to the home page
+* If the user by mistake clicked the ;login button on the landing page but is not a registered user, there is a SIGNUP button. If the user presses this button, they will be taken into the signup page 
+
+## Home Page
+* This page displays all the podcasts on the database in a scrollable view.
+* Each podcast has:
+1. A title
+2. A description
+3. A user who uploaded the podcast
+4. A play button which allows the user to play, pause, fast-forward and rewind the podcast audio
+5. A comment box which displays all of the comments that are linked to each podcast
+6. A profile picture of the suer who uploaded the podcast
+7. A background image
+* The user is able to scroll through all the podcasts and listen to each podcast and view all the comments associated with each podcast
 
 ## Database Structure
 - The following Entity Relationship Diagram gives a broad overview of how data will be structured within the MySQL Database:
