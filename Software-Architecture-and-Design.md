@@ -19,8 +19,13 @@
 - Elaboration on these in the high-level design segment of this page.
 
 ## High-Level Design (HLD)
-The following segment gives an overview of the entire system (components) to date (as of sprint 2 concluding on 08/05/2022): 
-- Component **LOGIN**: This dsfsf
+The following segment gives an overview of the entire system to date (as of sprint 2 concluding on 08/05/2022): 
+- Component **LANDING PAGE**: This module encompasses the components **LOGIN **and **REGISTER **and will be the first interface that an end-user will see.
+- Component **HOME**: The structure of the home page is similar to that of TikTok. However, it differs in that users scroll through a list of podcasts and not a list of videos. Each **PODCAST** instance that is rendered is a react component and encompasses sub-components **AUDIO** and **COMMENT**.
+- The AUDIO and COMMENT components are specific to the podcast they reside in.
+- **AUDIO** is responsible for making the audio of the podcast available to the end user.
+- **COMMENT** is responsible for displaying all comments for a particular podcast. (Contrasted to TikTok where there exists a comments section for each video).
+
 
 
 ## Database Structure
