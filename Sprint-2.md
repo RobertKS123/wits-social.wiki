@@ -303,7 +303,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Helped merge code in order to link design and functionality together
 
 Hlamolo Mhlanga:
 * 
@@ -332,7 +332,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Commented code
 
 Hlamolo Mhlanga:
 * 
@@ -361,4 +361,7 @@ Our client was very happy with the progress we had made. He asked us to get a wo
 - Evident improvement from sprint 1.
 - Tasks delegated more efficiently.
 - Objectives completed without stress that we won't meet deadlines.
+- Each task was split according to each person's strength.
+- As coding becomes more important, more focus is going to be needed on the coding aspect with most of team coding.
+
 ## Backlog Refinement
