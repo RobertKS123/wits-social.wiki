@@ -9,17 +9,3 @@
 
 - **SPRINT 4**
   - [[Sprint 4]]
-
-
-# Sprint 4
-
-## Sprint Planning Meeting
-
-## Daily Scrum Meetings
-
-## Sprint Review Meeting
-
-## Sprint Retrospective Meeting
-
-## Backlog Refinement
-
