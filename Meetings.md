@@ -717,7 +717,7 @@ Socrati Balassis:
 ### Friday 22 April:
 
 Alan Burke:
-* 
+* Found a good React UI framework at : https://mui.com/material-ui/
 
 Alexandros Papademetriou:
 * 
@@ -746,7 +746,7 @@ Socrati Balassis:
 ### Monday 25 April:
 
 Alan Burke:
-* 
+* Created tables for podcasts and comments on the server and linked with necessary foreign keys.
 
 Alexandros Papademetriou:
 * 
@@ -775,7 +775,7 @@ Socrati Balassis:
 ### Tuesday 26 April:
 
 Alan Burke:
-* 
+* Populated tables with sample data for testing.
 
 Alexandros Papademetriou:
 * 
@@ -806,7 +806,7 @@ Socrati Balassis:
 Held a meeting on Microsoft Teams
 
 Alan Burke:
-* 
+* Revised the php files and ensured that they output the correct JSON arrays in response to different parameters.
 
 Alexandros Papademetriou:
 * 
@@ -835,7 +835,7 @@ Socrati Balassis:
 ### Friday 29 April:
 
 Alan Burke:
-* 
+* Carried on with the homepage and attempted to incorporate Chad's logic with the visual components that he made.
 
 Alexandros Papademetriou:
 * 
@@ -868,7 +868,10 @@ Held a meeting on Microsoft Teams
 Held a meeting on Microsoft Teams
 
 Alan Burke:
-* 
+* Conducted research with the following useful links:
+* https://www.w3schools.com/icons/fontawesome_icons_text.asp
+* https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css
+* https://www.w3schools.com/w3css/w3css_display.asp
 
 Alexandros Papademetriou:
 * 
