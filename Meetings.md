@@ -984,7 +984,7 @@ Socrati Balassis:
 * Listened to meeting recordings to catch up what I had missed out on
 
 ## Sprint Review Meeting
-Our client was very happy with the progress we had made. He asked us to get a working landing page and we managed to do so with features such as scrolling through podcasts, listening to podcasts and reading through comments. He suggested that we change the fonts on some of our pages to make it easier on the eye for the user. Socrati will now communicate with the client when we will have our sprint 3 meeting as he wanted some time to plan what he wanted to see from us in the next sprint.
+Our client was very happy with the progress we had made. He asked us to get a working landing page and we managed to do so with features such as scrolling through podcasts, listening to podcasts and reading through comments. He suggested that we change the fonts (preferably Open Sans) on some of our pages to make it easier on the eye for the user. Socrati will now communicate with the client when we will have our sprint 3 meeting as he wanted some time to plan what he wanted to see from us in the next sprint.
 
 ## Sprint Retrospective Meeting
 I think the group worked well as everyone did what they had to. Everyone was assigned a task and everyone tried their best to complete it.
