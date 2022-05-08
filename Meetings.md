@@ -688,7 +688,7 @@ Socrati Balassis:
 ### Thursday 21 April:
 
 Alan Burke:
-* 
+* Looked at how a react project can be built to production with _npm run build_. Also looked specifically how the build folder can be deployed on 000WebHost.
 
 Alexandros Papademetriou:
 * 
