@@ -2,7 +2,7 @@
   - [Sprint 1](Sprint 1)
 
 - **SPRINT 2**
-  - [Sprint 2](Sprint 2)
+  - [[Sprint 2]](Sprint 2)
 # Sprint 3
 
 ## Sprint Planning Meeting
