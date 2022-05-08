@@ -11,8 +11,16 @@
 
 
 ## Software Design
-- Functional requirements received thus far include registration, login, and a forgot password facility.
+- Sprint 1 functional requirements received include registration, login, and a forgot password facility.
 - The client has requested that the above three use cases are implemented throughout the course of Sprint 1.
+- The forgot password facility has been added to the backlog as it is a complicated server-side task that will be implemented throughout the course of multiple sprints.
+- The primary requirement received for Sprint 2 is a scrolling home page component that allows end users to browse through a list of podcasts.
+- This component has multiple sub tasks that have been implemented.
+- Elaboration on these in the high-level design segment of this page.
+
+## High-Level Design (HLD)
+The following segment gives an overview of the entire system to date (as of sprint 2 concluding on 08/05/2022): 
+
 
 ## Database Structure
 - The following Entity Relationship Diagram gives a broad overview of how data will be structured within the MySQL Database:
