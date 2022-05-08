@@ -1,1 +1,364 @@
-.
+# Sprint 2
+
+## Sprint Planning Meeting
+DATE: 14 April 2022
+
+NOT a facebook/Instagram copy.
+* Focus on getting the figma structure down.
+* Title + Profile pic + background banner.
+* Can download icons as shown in Figma .
+* Description of podcast beneath the podcast title.
+* Adding comments is not main focus this sprint.
+* Comments should show the time that they are posted – but for now just a general
+comments section.
+* This sprint should have working audio with play button and fast forward and rewind buttons.
+* Picture is the profile pic of the user who uploaded the podcast.
+* As user signs in, podcasts should be scrollable.
+* Sprint 2 – primarily the home screen.
+* Profile pic + background banner is specific to the user that uploaded the podcast.
+
+## Daily Scrum Meetings
+
+Note: There were many public holidays during this sprint as well as mid-term break.
+Link to all recordings of meetings: https://drive.google.com/drive/folders/1lfosvtOo_uoMF6wKz2gAhVbNWXUXWGh8?usp=sharing
+
+### Wednesday 20 April:
+
+Alan Burke:
+* Drafted the DB structure for Sprint 2. Some adjustments may need to be made as the sprint progresses.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Watched tutorials about react and PHP
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Watched youtube tutorials on how to use react to build a webapp.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Began watching some React JS tutorials.
+
+Socrati Balassis:
+* Watched React Tutorial
+
+### Thursday 21 April:
+
+Alan Burke:
+* Looked at how a react project can be built to production with _npm run build_. Also looked specifically how the build folder can be deployed on 000WebHost.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Watched tutorials about react and PHP
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Used some more materials from w3School to learn react.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Continued with React tutorials.
+
+Socrati Balassis:
+* Learnt React on W3Schools
+
+### Friday 22 April:
+
+Alan Burke:
+* Found a good React UI framework at : https://mui.com/material-ui/
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Started coding profile page
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Started coding the forgot password page.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Could not work today due to religious reasons.
+
+Socrati Balassis:
+* Continued to learn React on W3Schools
+
+### Monday 25 April:
+
+Alan Burke:
+* Created tables for podcasts and comments on the server and linked with necessary foreign keys.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Carried on coding the profile page
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Looked into how to send an email to reset the password via the server.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Began creating the Figma representation of our UI.
+
+Socrati Balassis:
+* Looked into how the landing page would be coded
+
+### Tuesday 26 April:
+
+Alan Burke:
+* Populated tables with sample data for testing.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Carried on coding the profile page
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Carried on working on the front-end in resetting password.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Continued with Figma and researched how to export Figma to CSS.
+
+Socrati Balassis:
+* Continued research on landing page coding
+
+### Thursday 28 April:
+
+Held a meeting on Microsoft Teams
+
+Alan Burke:
+* Revised the php files and ensured that they output the correct JSON arrays in response to different parameters.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Carried on coding the profile page
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Carried on working on forgot/reset password.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Carried on with Figma.
+
+Socrati Balassis:
+* Worked with Blessed on user stories
+
+### Friday 29 April:
+
+Alan Burke:
+* Carried on with the homepage and attempted to incorporate Chad's logic with the visual components that he made.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Started coding the home page 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* Completed the front end for password reset/forgot.
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Finished with the overall layout of Figma, now looking to clean up the UI.
+
+Socrati Balassis:
+* Uploaded User Stories and worked with Ale on User acceptance tests
+
+### Monday 2 May:
+Held a meeting on Microsoft Teams
+
+### Tuesday 3 May:
+Held a meeting on Microsoft Teams
+
+Alan Burke:
+* Conducted research with the following useful links:
+* https://www.w3schools.com/icons/fontawesome_icons_text.asp
+* https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css
+* https://www.w3schools.com/w3css/w3css_display.asp
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Carried on editing the home page 
+* Coded a landing page in react
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Finished with Figma, began trying to help other with their tasks.
+
+Socrati Balassis:
+* Got in touch with Sedzani (Client) and planned meeting time
+
+### Wednesday 4 May:
+
+Alan Burke:
+* Worked with Robert on a live call to revise css on landing page and to increase responsiveness.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* Carried on coding the home page
+* Edited the wiki page
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* Began attempting to create changes off of Chad's branch.
+
+Socrati Balassis:
+* Attempted to code log in page in own branch
+
+### Thursday 5 May:
+
+Alan Burke:
+* Merged required branches into snapshot/v1 branch in order to get all implemented features on local repository.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+*
+
+Socrati Balassis:
+* Tried to continue with code but other course commitments hindered.
+
+### Friday 6 May:
+
+Alan Burke:
+* Created build files needed for production and deployed to server.
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+* 
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Shwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* Listened to meeting recordings to catch up what I had missed out on
+
+## Sprint Review Meeting
+Our client was very happy with the progress we had made. He asked us to get a working landing page and we managed to do so with features such as scrolling through podcasts, listening to podcasts and reading through comments. He suggested that we change the fonts (preferably Open Sans) on some of our pages to make it easier on the eye for the user. Socrati will now communicate with the client when we will have our sprint 3 meeting as he wanted some time to plan what he wanted to see from us in the next sprint.
+
+## Sprint Retrospective Meeting
+- The group worked well as everyone did what they had to. 
+- Everyone was assigned a task and everyone tried their best to complete it.
+- Evident improvement from sprint 1.
+- Tasks delegated more efficiently.
+- Objectives completed without stress that we won't meet deadlines.
+## Backlog Refinement
