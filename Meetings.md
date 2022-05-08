@@ -901,7 +901,7 @@ Socrati Balassis:
 ### Wednesday 4 May:
 
 Alan Burke:
-* 
+* Worked with Robert on a live call to revise css on landing page and to increase responsiveness.
 
 Alexandros Papademetriou:
 * 
@@ -931,7 +931,7 @@ Socrati Balassis:
 ### Thursday 5 May:
 
 Alan Burke:
-* 
+* Merged required branches into snapshot/v1 branch in order to get all implemented features on local repository.
 
 Alexandros Papademetriou:
 * 
@@ -960,7 +960,7 @@ Socrati Balassis:
 ### Friday 6 May:
 
 Alan Burke:
-* 
+* Created build files needed for production and deployed to server.
 
 Alexandros Papademetriou:
 * 
