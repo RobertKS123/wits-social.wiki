@@ -659,7 +659,7 @@ Link to all recordings of meetings: https://drive.google.com/drive/folders/1lfos
 ### Wednesday 20 April:
 
 Alan Burke:
-* 
+* Drafted the DB structure for Sprint 2. Some adjustments may need to be made as the sprint progresses.
 
 Alexandros Papademetriou:
 * 
