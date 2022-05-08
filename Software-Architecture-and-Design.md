@@ -19,7 +19,8 @@
 - Elaboration on these in the high-level design segment of this page.
 
 ## High-Level Design (HLD)
-The following segment gives an overview of the entire system to date (as of sprint 2 concluding on 08/05/2022): 
+The following segment gives an overview of the entire system (components) to date (as of sprint 2 concluding on 08/05/2022): 
+- Component **LOGIN**: This dsfsf
 
 
 ## Database Structure
