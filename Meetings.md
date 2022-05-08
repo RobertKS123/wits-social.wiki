@@ -683,7 +683,7 @@ Sean Terespolsky:
 * Began watching some React JS tutorials.
 
 Socrati Balassis:
-* 
+* Watched React Tutorial
 
 ### Thursday 21 April:
 
@@ -712,7 +712,7 @@ Sean Terespolsky:
 * Continued with React tutorials.
 
 Socrati Balassis:
-* 
+* Learnt React on W3Schools
 
 ### Friday 22 April:
 
@@ -741,7 +741,7 @@ Sean Terespolsky:
 * Could not work today due to religious reasons.
 
 Socrati Balassis:
-* 
+* Continued to learn React on W3Schools
 
 ### Monday 25 April:
 
@@ -770,7 +770,7 @@ Sean Terespolsky:
 * Began creating the Figma representation of our UI.
 
 Socrati Balassis:
-* 
+* Looked into how the landing page would be coded
 
 ### Tuesday 26 April:
 
@@ -799,7 +799,7 @@ Sean Terespolsky:
 * Continued with Figma and researched how to export Figma to CSS.
 
 Socrati Balassis:
-* 
+* Continued research on landing page coding
 
 ### Thursday 28 April:
 
@@ -830,7 +830,7 @@ Sean Terespolsky:
 * Carried on with Figma.
 
 Socrati Balassis:
-* 
+* Worked with Blessed on user stories
 
 ### Friday 29 April:
 
@@ -859,7 +859,7 @@ Sean Terespolsky:
 * Finished with the overall layout of Figma, now looking to clean up the UI.
 
 Socrati Balassis:
-* 
+* Uploaded User Stories and worked with Ale on User acceptance tests
 
 ### Monday 2 May:
 Held a meeting on Microsoft Teams
@@ -893,7 +893,7 @@ Sean Terespolsky:
 * Finished with Figma, began trying to help other with their tasks.
 
 Socrati Balassis:
-* 
+* Got in touch with Sedzani (Client) and planned meeting time
 
 ### Wednesday 4 May:
 
@@ -923,7 +923,7 @@ Sean Terespolsky:
 * Began attempting to create changes off of Chad's branch.
 
 Socrati Balassis:
-* 
+* Attempted to code log in page in own branch
 
 ### Thursday 5 May:
 
@@ -952,7 +952,7 @@ Sean Terespolsky:
 *
 
 Socrati Balassis:
-* 
+* Tried to continue with code but other course commitments hindered.
 
 ### Friday 6 May:
 
@@ -981,12 +981,13 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Listened to meeting recordings to catch up what I had missed out on
 
 ## Sprint Review Meeting
+Our client was very happy with the progress we had made. He asked us to get a working landing page and we managed to do so with features such as scrolling through podcasts, listening to podcasts and reading through comments. He suggested that we change the fonts on some of our pages to make it easier on the eye for the user. Socrati will now communicate with the client when we will have our sprint 3 meeting as he wanted some time to plan what he wanted to see from us in the next sprint.
 
 ## Sprint Retrospective Meeting
-
+I think the group worked well as everyone did what they had to. Everyone was assigned a task and everyone tried their best to complete it.
 ## Backlog Refinement
 
 # Sprint 3
