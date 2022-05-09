@@ -248,7 +248,7 @@ Chad Rayd:
 * Coded a landing page in react
 
 Hlamolo Mhlanga:
-* 
+* wrote a code that allows audio to play from a URL.
 
 Malcolm:
 *
