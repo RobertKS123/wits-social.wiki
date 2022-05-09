@@ -34,7 +34,7 @@ Chad Rayd:
 * Watched tutorials about react and PHP
 
 Hlamolo Mhlanga:
-* 
+*  researched about how to code upload page on react js.
 
 Malcolm:
 *
@@ -63,7 +63,8 @@ Chad Rayd:
 * Watched tutorials about react and PHP
 
 Hlamolo Mhlanga:
-* 
+* Tested a source code for upload page but got errors
+
 
 Malcolm:
 *
@@ -92,7 +93,7 @@ Chad Rayd:
 * Started coding profile page
 
 Hlamolo Mhlanga:
-* 
+*  Debugging a source code for upload page.
 
 Malcolm:
 *
@@ -121,7 +122,7 @@ Chad Rayd:
 * Carried on coding the profile page
 
 Hlamolo Mhlanga:
-* 
+*  Made research on Figma to CSS.
 
 Malcolm:
 *
@@ -150,7 +151,7 @@ Chad Rayd:
 * Carried on coding the profile page
 
 Hlamolo Mhlanga:
-* 
+*  Started coding an upload page
 
 Malcolm:
 *
@@ -180,8 +181,8 @@ Alexandros Papademetriou:
 Chad Rayd:
 * Carried on coding the profile page
 
-Hlamolo Mhlanga:
-* 
+Hlamolo Mhlanga: 
+* continued working on upload page.
 
 Malcolm:
 *
