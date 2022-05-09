@@ -159,8 +159,8 @@ Malcolm:
 Nyengerai Blessed:
 * Carried on working on the front-end in resetting password.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Started on the login Page
 
 Sean Terespolsky:
 * Continued with Figma and researched how to export Figma to CSS.
@@ -190,8 +190,8 @@ Malcolm:
 Nyengerai Blessed:
 * Carried on working on forgot/reset password.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Started on the css of the login and signup page
 
 Sean Terespolsky:
 * Carried on with Figma.
@@ -219,8 +219,8 @@ Malcolm:
 Nyengerai Blessed:
 * Completed the front end for password reset/forgot.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Lookin into hiding component's with css
 
 Sean Terespolsky:
 * Finished with the overall layout of Figma, now looking to clean up the UI.
@@ -256,8 +256,8 @@ Malcolm:
 Nyengerai Blessed:
 * 
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Moved Navbar to the bottom of the screen and made it dynamic
 
 Sean Terespolsky:
 * Finished with Figma, began trying to help other with their tasks.
@@ -286,8 +286,8 @@ Malcolm:
 Nyengerai Blessed:
 * 
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Merged all the code together and then merged it into the master branch
 
 Sean Terespolsky:
 * Began attempting to create changes off of Chad's branch.
@@ -315,8 +315,8 @@ Malcolm:
 Nyengerai Blessed:
 * 
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Created a release on github
 
 Sean Terespolsky:
 *
@@ -344,8 +344,8 @@ Malcolm:
 Nyengerai Blessed:
 * 
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Redid the Landing page css
 
 Sean Terespolsky:
 * 
