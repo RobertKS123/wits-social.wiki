@@ -101,8 +101,8 @@ Malcolm:
 Nyengerai Blessed:
 * Started coding the forgot password page.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Finished Remaking the signup page
 
 Sean Terespolsky:
 * Could not work today due to religious reasons.
