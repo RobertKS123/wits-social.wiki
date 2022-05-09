@@ -369,3 +369,15 @@ Our client was very happy with the progress we had made. He asked us to get a wo
 - As coding becomes more important, more focus is going to be needed on the coding aspect with most of the team coding.
 
 ## Backlog Refinement
+### Part of project that is complete:
+* PHP files
+* Database set-up
+* Most UML diagrams
+* All user stories and user-acceptance-tests
+* Github repo, wiki page, project, circle CI and coveralls
+* Landing page, login page, signup page and home page
+
+
+### Part of project that is still "in-the-works":
+* Email verification using react and PHP
+* Confirm password using react and PHP
