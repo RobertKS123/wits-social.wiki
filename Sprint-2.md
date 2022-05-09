@@ -72,8 +72,8 @@ Malcolm:
 Nyengerai Blessed:
 * Used some more materials from w3School to learn react.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Started remaking the signup page
 
 Sean Terespolsky:
 * Continued with React tutorials.
