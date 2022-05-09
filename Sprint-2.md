@@ -211,7 +211,7 @@ Chad Rayd:
 * Started coding the home page 
 
 Hlamolo Mhlanga:
-* 
+* Ran tests on the upload page and debugging.
 
 Malcolm:
 *
@@ -278,7 +278,7 @@ Chad Rayd:
 * Edited the wiki page
 
 Hlamolo Mhlanga:
-* 
+* Was preparing for the Software Development test no.2.
 
 Malcolm:
 *
@@ -307,7 +307,7 @@ Chad Rayd:
 * Helped merge code in order to link design and functionality together
 
 Hlamolo Mhlanga:
-* 
+*  Was preparing for the Software Development test no.2.
 
 Malcolm:
 *
