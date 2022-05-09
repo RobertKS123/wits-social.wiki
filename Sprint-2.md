@@ -42,8 +42,8 @@ Malcolm:
 Nyengerai Blessed:
 * Watched youtube tutorials on how to use react to build a webapp.
 
-Robert Shwarz:
-* 
+Robert Schwarz:
+* Looked into how Components Work in React JS
 
 Sean Terespolsky:
 * Began watching some React JS tutorials.
