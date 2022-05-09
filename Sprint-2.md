@@ -28,7 +28,7 @@ Alan Burke:
 * Drafted the DB structure for Sprint 2. Some adjustments may need to be made as the sprint progresses.
 
 Alexandros Papademetriou:
-* 
+* Researched how to use React for a web app.
 
 Chad Rayd:
 * Watched tutorials about react and PHP
@@ -87,7 +87,7 @@ Alan Burke:
 * Found a good React UI framework at : https://mui.com/material-ui/
 
 Alexandros Papademetriou:
-* 
+* Watched tutorials on how to use React and started practicing it.
 
 Chad Rayd:
 * Started coding profile page
@@ -116,7 +116,7 @@ Alan Burke:
 * Created tables for podcasts and comments on the server and linked with necessary foreign keys.
 
 Alexandros Papademetriou:
-* 
+* Researched and began working on the landing page.
 
 Chad Rayd:
 * Carried on coding the profile page
@@ -145,7 +145,7 @@ Alan Burke:
 * Populated tables with sample data for testing.
 
 Alexandros Papademetriou:
-* 
+* Carried on with the landing page.
 
 Chad Rayd:
 * Carried on coding the profile page
@@ -176,7 +176,7 @@ Alan Burke:
 * Revised the php files and ensured that they output the correct JSON arrays in response to different parameters.
 
 Alexandros Papademetriou:
-* 
+* Continued working and researching how to do the landing page.
 
 Chad Rayd:
 * Carried on coding the profile page
@@ -205,7 +205,7 @@ Alan Burke:
 * Carried on with the homepage and attempted to incorporate Chad's logic with the visual components that he made.
 
 Alexandros Papademetriou:
-* 
+* Did the User Acceptance tests.
 
 Chad Rayd:
 * Started coding the home page 
@@ -241,7 +241,7 @@ Alan Burke:
 * https://www.w3schools.com/w3css/w3css_display.asp
 
 Alexandros Papademetriou:
-* 
+* Started working on the home page.
 
 Chad Rayd:
 * Carried on editing the home page 
@@ -271,7 +271,7 @@ Alan Burke:
 * Worked with Robert on a live call to revise css on landing page and to increase responsiveness.
 
 Alexandros Papademetriou:
-* 
+* Carried on trying to code the home page.
 
 Chad Rayd:
 * Carried on coding the home page
@@ -301,7 +301,7 @@ Alan Burke:
 * Merged required branches into snapshot/v1 branch in order to get all implemented features on local repository.
 
 Alexandros Papademetriou:
-* 
+* Checked the project backlog to see if anything outstanding had to be completed.
 
 Chad Rayd:
 * Helped merge code in order to link design and functionality together
@@ -330,7 +330,7 @@ Alan Burke:
 * Created build files needed for production and deployed to server.
 
 Alexandros Papademetriou:
-* 
+* Was unable to work as I was at the doctor the whole day.
 
 Chad Rayd:
 * Commented code
