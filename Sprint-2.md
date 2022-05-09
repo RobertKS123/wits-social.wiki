@@ -319,7 +319,7 @@ Robert Schwarz:
 * Created a release on github
 
 Sean Terespolsky:
-*
+* Reviewed Backlog in order to see what tasks are outstanding for this sprint.
 
 Socrati Balassis:
 * Tried to continue with code but other course commitments hindered.
@@ -348,7 +348,7 @@ Robert Schwarz:
 * Redid the Landing page css
 
 Sean Terespolsky:
-* 
+* Checked all sprint supporting documentation to ensure nothing was left out for the sprint retrospective.
 
 Socrati Balassis:
 * Listened to meeting recordings to catch up what I had missed out on
@@ -367,6 +367,7 @@ Our client was very happy with the progress we had made. He asked us to get a wo
 - Objectives completed without stress that we won't meet deadlines.
 - Each task was split according to each person's strength.
 - As coding becomes more important, more focus is going to be needed on the coding aspect with most of the team coding.
+- Cohesive communication between group members substantially increased, which helped us determine which tasks required the most attention. 
 
 ## Backlog Refinement
 ### Part of project that is complete:
