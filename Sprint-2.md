@@ -336,7 +336,7 @@ Chad Rayd:
 * Commented code
 
 Hlamolo Mhlanga:
-* 
+*  Was preparing for the Software Development test no.2.
 
 Malcolm:
 *
