@@ -254,7 +254,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Started css code for reset password page.
 
 Robert Schwarz:
 * Moved Navbar to the bottom of the screen and made it dynamic
@@ -284,7 +284,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Continued working on the css code for reset password.
 
 Robert Schwarz:
 * Merged all the code together and then merged it into the master branch
@@ -313,7 +313,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Completed all user stories and user acceptence test.
 
 Robert Schwarz:
 * Created a release on github
@@ -342,7 +342,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Couldn't attend meeting on teams but watched the video to catchup.
 
 Robert Schwarz:
 * Redid the Landing page css
@@ -368,6 +368,7 @@ Our client was very happy with the progress we had made. He asked us to get a wo
 - Each task was split according to each person's strength.
 - As coding becomes more important, more focus is going to be needed on the coding aspect with most of the team coding.
 - Cohesive communication between group members substantially increased, which helped us determine which tasks required the most attention. 
+- Each team member did their best in completing all their tasks for the sprint and also assisted those who needed help.
 
 ## Backlog Refinement
 ### Part of project that is complete:
