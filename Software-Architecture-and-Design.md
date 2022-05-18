@@ -63,7 +63,8 @@ The following segment gives an overview of the entire system to date (as of spri
 * The user is able to scroll through all the podcasts and listen to each podcast and view all the comments associated with each podcast
 
 ## Database Structure
-- The following Entity Relationship Diagram gives a broad overview of how data will be structured within the MySQL Database:
+- The following Entity Relationship Diagram gives a broad overview (as of Sprint 3) of how data will be structured within the MySQL Database:
 
-![sprint_2 drawio](https://user-images.githubusercontent.com/85442911/166263796-10a0bd07-1a48-4d17-8767-2984397de8ab.png)
+![Sprint3_ERD](https://user-images.githubusercontent.com/85442911/169067977-6cdfe1ff-fcbd-4a6a-a377-f49b97f941bc.PNG)
+
 
