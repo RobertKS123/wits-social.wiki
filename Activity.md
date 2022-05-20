@@ -7,4 +7,13 @@
 # Scroll
 ![activityScroll](https://user-images.githubusercontent.com/85442911/167310069-a0f334fb-79bc-4f76-8571-0860a767f73d.PNG)
 
-# Forgot Password
+# Like 
+
+
+# Pause/Play
+
+
+# Comment
+
+
+# Upload
