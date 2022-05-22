@@ -31,7 +31,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Looked into how to send an email using PHP.
 
 Robert Schwarz:
 * 
@@ -60,7 +60,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Looked into different ways to Authenticate an email using php.
 
 Robert Schwarz:
 * 
@@ -89,7 +89,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Decided on using a 5 digit code that will be sent to a user email in order to verify it.
 
 Robert Schwarz:
 * 
@@ -119,7 +119,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Started working on the front end of the email authentication.
 
 Robert Schwarz:
 * 
@@ -151,7 +151,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Continued working on the front end of the email authentication.
 
 Robert Schwarz:
 * 
@@ -186,7 +186,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* found some resources with information on how to send an email from the server using php.
 
 Robert Schwarz:
 * 
@@ -209,7 +209,7 @@ Comments from client:
 * The client was happy with the progress made for this sprint
 * All aspects of the clients requirements were met 
 * The client suggested a few changes to be made:
-1. Change the colour of the like button
+1. Change the color of the like button
 2. Remove the border around the comments
 3. Edit the upload page to look better
 4. Make sure that there is a difference between a button and a text-insert tab
@@ -219,6 +219,7 @@ Comments from client:
 * The time-frame for this sprint was shorter than usual so less was needed to be accomplished.
 * Tasks could have been split up more evenly.
 * Ran into CSS styling issues due to time constraints. Most time was spent debugging the logic of the Upload component. (Front-end and Back-end)
+* Struggled to complete email verification and email authentication.
 
 ## Backlog Refinement
 
