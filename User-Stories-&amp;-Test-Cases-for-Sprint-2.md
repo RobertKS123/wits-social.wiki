@@ -27,6 +27,17 @@ Task: Code audio files in a way that the user can pause and unpause audio with t
 
 # User Acceptance Tests
 
+## **AUDIO UPLOAD**
+Given I am a registered end user, when I upload audio files, then I am able to share my content with other users.
+
+## **USER COMMENTS**
+Given I am a registered end user, when I comment on an audio file, then I will be able to share my thoughts with other users.
+
+## **COMMENT NAVIGATION**
+Given I am a registered end user, when I navigate through the comment section, then I’ll be able to see other users comments.
+
+## **SCROLLING**
+Given I am a registered end user, when I scroll through my feed, then I’ll be able to view other users content.
 
 ## **PLAY/PAUSE**
 Given I am a registered end user, when I press the play or pause button, then I’ll be able to control when I listen to the podcast.
