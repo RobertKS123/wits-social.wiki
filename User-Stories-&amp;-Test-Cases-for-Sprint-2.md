@@ -24,3 +24,9 @@ Task: Create landing page in a way that users can scroll up and down to navigate
 As a registered end user, I want to be able to play and pause audio so that I can control when I listen to the podcast audio.
 
 Task: Code audio files in a way that the user can pause and unpause audio with the click of a button
+
+# User Acceptance Tests
+
+
+## **PLAY/PAUSE**
+Given I am a registered end user, when I press the play or pause button, then I’ll be able to control when I listen to the podcast.
