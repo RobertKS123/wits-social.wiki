@@ -12,10 +12,200 @@ Requirements from the client:
 
 ## Daily Scrum Meetings
 
+### Friday 13 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+### Monday 16 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+Tuesday 17 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+
+### Wednesday 18 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+
+### Thursday 19 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
+
+### Friday 20 May:
+
+Alan Burke:
+* 
+
+Alexandros Papademetriou:
+* 
+
+Chad Rayd:
+* 
+
+Hlamolo Mhlanga:
+*  
+
+Malcolm:
+*
+
+Nyengerai Blessed:
+* 
+
+Robert Schwarz:
+* 
+
+Sean Terespolsky:
+* 
+
+Socrati Balassis:
+* 
+
 
 
 ## Sprint Review Meeting
 
+Date: 22 May 2022
+Platform: Microsoft Teams
+
+Comments from client:
+* The client was happy with the progress made for this sprint
+* All aspects of the clients requirements were met 
+* The client suggested a few changes to be made:
+1. Change the colour of the like button
+2. Remove the border around the comments
+3. Edit the upload page to look better
+4. are sure there is a difference between a button and a text-insert tab
+
 ## Sprint Retrospective Meeting
 
 ## Backlog Refinement
+
