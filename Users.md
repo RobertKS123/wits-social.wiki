@@ -7,16 +7,6 @@ Task: Create login page
 As an unregistered end user, I will enter all relevant details needed, so that I can register for the system.
 Task: Create registration page
 
-## **FORGOT PASSWORD**
-As a registered end user, I will enter my email address, so that I can follow the necessary steps to reset my password.
-Task: Create a PHP file in order to reset password
-Task: Create react code in order to send new password to database
-
-## **EMAIL VERIFICATION**
-As a registering end user, I will access the link sent to my email, so that my account can be verified and registered on the system.
-Task: Create react code in order to send email verification code to user's email
-Task: Create a textbox in code in order to check if email verification code matches with what was sent
-
 ## **PASSWORD HASHING**
 As a registering end user, I want the system to safeguard and hash my password so that my sensitive data remains private and confidential.
 Task: Hash all the passwords that are on the database
@@ -45,6 +35,9 @@ Task: Code audio files in a way that the user can pause and unpause audio with t
 As a registered end user, I want to be able to like a podcast so that I can support fellow content creators and show what content interests me.
 Task: Code a like button
 
+## **MUTE/UNMUTE**
+As a registered end user, I want to be able to mute and unmute audio of a podcast so that I can choose which parts of the podcast I want to hear.
+Task: Implement button that mutes and unmutes audio
 
 # User Acceptance Tests
 ## **LOGIN PAGE**
