@@ -208,6 +208,11 @@ Comments from client:
 4. are sure there is a difference between a button and a text-insert tab
 
 ## Sprint Retrospective Meeting
+* This sprint went well.
+* The time-frame for this sprint was shorter than usual so less was needed to be accomplished
+* Tasks could have been split up more evenly
 
 ## Backlog Refinement
 
+* Email verification
+* Forgot password option
