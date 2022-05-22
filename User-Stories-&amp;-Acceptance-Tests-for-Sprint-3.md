@@ -20,4 +20,5 @@ Task: Create upload podcast system so user can upload audio
 ## **LIKES**
 Given I am a registered end user, when I press the like button, then I can show support to other content creators and show what content interests me.
 
-##
+## **PODCAST UPLOAD**
+Given I am a registered end user, when I upload podcasts, then I am able to share my content with other users.
