@@ -1,16 +1,14 @@
-# User Stories
-
 - **SPRINT 1**
-  - [[Sprint 1]]
+  - [[User Stories & Test Cases for Sprint 1]]
 
 - **SPRINT 2**
-  - [[Sprint 2]]
+  - [[User Stories & Test Cases for Sprint 2]]
 
 - **SPRINT 3**
-  - [[Sprint 3]]
+  - [[User Stories & Test Cases for Sprint 3]]
 
 - **SPRINT 4**
-  - [[Sprint 4]]
+  - [[User Stories & Test Cases for Sprint 4]]
 
 
 ## **LOGIN PAGE**
