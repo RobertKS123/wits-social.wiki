@@ -10,6 +10,7 @@
 - **SPRINT 4**
   - [[User Stories & Acceptance Tests for Sprint 4]]
 
+# User Stories
 
 ## **LOGIN PAGE**
 As a registered end user, I will enter my login credentials, so that I can access the system.
@@ -52,6 +53,7 @@ As a registered end user, I want to be able to mute and unmute audio of a podcas
 Task: Implement button that mutes and unmutes audio
 
 # User Acceptance Tests
+
 ## **LOGIN PAGE**
 Given I am a registered end user, when I enter my login credentials, then I am able to access the system.
 
