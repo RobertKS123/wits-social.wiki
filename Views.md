@@ -14,4 +14,5 @@ Each of the views can be seen below:
 - **Physical View**
   - [Deployment Diagram](Deployment)
 
-- [**Use Case Diagram**](Use%20Case)
+- **Scenario** 
+[**Use Case Diagram**](Use%20Case)
