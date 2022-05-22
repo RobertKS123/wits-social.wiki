@@ -13,7 +13,12 @@ Task: Implement button that mutes and unmutes audio
 ## **PODCAST UPLOAD**
 As a registered end user, I want to be able to upload my podcast (title, description & audio component) so that I can share my content with other users.
 
-Task: Create upload podcast system so user can upload audio
+Task: Create upload podcast system so users can upload podcasts (title, description & audio component)
+
+## **USER COMMENTS** 
+As a registered end user, I want to be able to comment on any audio file so that I can share my thoughts with other users.
+
+Task: Create comment box so users can upload and see comments of other users
 
 # User Acceptance Tests
 
