@@ -3,6 +3,7 @@
 ## Sprint Planning Meeting
 
 Date: 12 May 2022
+
 Platform: Microsoft Teams
 
 Requirements from the client:
@@ -194,6 +195,7 @@ Socrati Balassis:
 ## Sprint Review Meeting
 
 Date: 22 May 2022
+
 Platform: Microsoft Teams
 
 Comments from client:
