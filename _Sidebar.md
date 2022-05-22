@@ -6,7 +6,7 @@
     - [[Sprint 3]]
     - [[Sprint 4]]
   - [[Users]]
-    - [[Sprint 1]]
+    - [[User Stories & Test Cases Sprint 1]]
     - [[Sprint 2]]
     - [[Sprint 3]]
     - [[Sprint 4]]
