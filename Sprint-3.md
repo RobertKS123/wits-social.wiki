@@ -22,7 +22,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Looked into how to integrate circle ci with our project
 
 Hlamolo Mhlanga:
 *  
@@ -51,7 +51,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Started coding the like component 
 
 Hlamolo Mhlanga:
 *  
@@ -80,7 +80,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the like component
 
 Hlamolo Mhlanga:
 *  
@@ -110,7 +110,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Finished coding the like component 
 
 Hlamolo Mhlanga:
 *  
@@ -140,7 +140,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Started coding the comment component
 
 Hlamolo Mhlanga:
 *  
@@ -170,7 +170,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Finished coding the comment component
 
 Hlamolo Mhlanga:
 *  
