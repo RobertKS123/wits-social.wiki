@@ -15,6 +15,7 @@
 - The client has requested that the above three use cases are implemented throughout the course of Sprint 1.
 - The forgot password facility has been added to the backlog as it is a complicated server-side task that will be implemented throughout the course of multiple sprints.
 - The primary requirement received for Sprint 2 is a scrolling home page component that allows end users to browse through a list of podcasts.
+- The primary focus for Sprint 3 is to be able to add a comment, to like a specific podcast and for a user to be able to upload a podcast.
 - This component has multiple sub tasks that have been implemented.
 - Elaboration on these in the high-level design segment of this page.
 
@@ -25,6 +26,7 @@ The following segment gives an overview of the entire system to date (as of spri
 - The AUDIO and COMMENT components are specific to the podcast they reside in.
 - **AUDIO** is responsible for making the audio of the podcast available to the end user.
 - **COMMENT** is responsible for displaying all comments for a particular podcast. (Contrasted to TikTok where there exists a comments section for each video).
+- A user is able to add a comment to a specific podcast as well as like a specific podcast.
 
 ## Landing Page
 * When the user first enters the website url, they will be open the LANDING PAGE. They will be presented with 2 options - either click the SIGNUP button or LOGIN BUTTON.
@@ -60,7 +62,19 @@ The following segment gives an overview of the entire system to date (as of spri
 5. A comment box which displays all of the comments that are linked to each podcast
 6. A profile picture of the suer who uploaded the podcast
 7. A background image
+8. A like button
 * The user is able to scroll through all the podcasts and listen to each podcast and view all the comments associated with each podcast
+
+### Comment Box on Home Page
+* The user is able to scroll through all the comments associated with each podcast
+* The user is able to add a comment to each podcast
+
+## Upload Page
+* A user is able to upload a podcast to the database so that it can be featured on the home page
+* A user must include the following when uploading a podcast:
+1. A title
+2. A description
+3. Either a mp3 file or wav file
 
 ## Database Structure
 - The following Entity Relationship Diagram gives a broad overview (as of Sprint 3) of how data will be structured within the MySQL Database:
