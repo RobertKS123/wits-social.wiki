@@ -70,7 +70,7 @@ Sean Terespolsky:
 Socrati Balassis:
 * 
 
-Tuesday 17 May:
+### Tuesday 17 May:
 
 Alan Burke:
 * 
