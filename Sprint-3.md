@@ -45,7 +45,7 @@ Socrati Balassis:
 ### Monday 16 May:
 
 Alan Burke:
-* 
+* Looked at the creation/insertion of comments with date and time of submission. Link: https://www.delftstack.com/howto/php/how-to-convert-datetime-to-string-in-php/
 
 Alexandros Papademetriou:
 * 
@@ -74,7 +74,7 @@ Socrati Balassis:
 ### Tuesday 17 May:
 
 Alan Burke:
-* 
+* Created PHP script to upload an audio file/podcast.
 
 Alexandros Papademetriou:
 * 
@@ -104,7 +104,7 @@ Socrati Balassis:
 ### Wednesday 18 May:
 
 Alan Burke:
-* 
+* Looked into using composite primary key (podcast_id and user_id) to uniquely identify like instances.
 
 Alexandros Papademetriou:
 * 
@@ -134,7 +134,9 @@ Socrati Balassis:
 ### Thursday 19 May:
 
 Alan Burke:
-* 
+* Today I revised the ERD on the wiki and added a table to keep track of which users have liked which podcasts. 
+* Created PHP script to insert comments for podcasts.
+* Created PHP script to like or unlike a particular podcast.
 
 Alexandros Papademetriou:
 * 
@@ -164,7 +166,12 @@ Socrati Balassis:
 ### Friday 20 May:
 
 Alan Burke:
-* 
+* Created class diagram with the use of the following links:
+* https://app.diagrams.net/
+* https://www.c-sharpcorner.com/UploadFile/ff2f08/association-aggregation-and-composition/
+* https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-aggregation-vs-composition/
+* Created BUILD files with npm run build.
+* Uploaded BUILD files to server.
 
 Alexandros Papademetriou:
 * 
