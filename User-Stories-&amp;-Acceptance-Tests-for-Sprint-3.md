@@ -16,7 +16,7 @@ As a registered end user, I want to be able to upload my podcast (title, descrip
 Task: Create upload podcast system so users can upload podcasts (title, description & audio component)
 
 ## **USER COMMENTS** 
-As a registered end user, I want to be able to comment on any audio file so that I can share my thoughts with other users.
+As a registered end user, I want to be able to comment on any podcast so that I can share my thoughts with other users.
 
 Task: Create comment box so users can upload and see comments of other users
 
@@ -27,3 +27,6 @@ Given I am a registered end user, when I press the like button, then I can show 
 
 ## **PODCAST UPLOAD**
 Given I am a registered end user, when I upload podcasts, then I am able to share my content with other users.
+
+## **USER COMMENTS**
+Given I am a registered end user, when I comment on a podcast, then I will be able to share my thoughts with other users.
