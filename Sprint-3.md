@@ -205,7 +205,7 @@ Comments from client:
 1. Change the colour of the like button
 2. Remove the border around the comments
 3. Edit the upload page to look better
-4. are sure there is a difference between a button and a text-insert tab
+4. Make sure that there is a difference between a button and a text-insert tab
 
 ## Sprint Retrospective Meeting
 * This sprint went well.
