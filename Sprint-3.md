@@ -16,7 +16,7 @@ Requirements from the client:
 ### Friday 13 May:
 
 Alan Burke:
-* 
+* Researched unit testing with jest in react. Link: https://www.youtube.com/watch?v=3e1GHCA3GP0
 
 Alexandros Papademetriou:
 * 
