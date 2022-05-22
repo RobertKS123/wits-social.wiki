@@ -10,7 +10,14 @@ As a registered end user, I want to be able to mute and unmute audio of a podcas
 
 Task: Implement button that mutes and unmutes audio
 
+## **PODCAST UPLOAD**
+As a registered end user, I want to be able to upload my podcast (title, description & audio component) so that I can share my content with other users.
+
+Task: Create upload podcast system so user can upload audio
+
 # User Acceptance Tests
 
 ## **LIKES**
 Given I am a registered end user, when I press the like button, then I can show support to other content creators and show what content interests me.
+
+##
