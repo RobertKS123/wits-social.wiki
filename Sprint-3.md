@@ -219,7 +219,7 @@ Comments from client:
 * The time-frame for this sprint was shorter than usual so less was needed to be accomplished.
 * Tasks could have been split up more evenly.
 * Ran into CSS styling issues due to time constraints. Most time was spent debugging the logic of the Upload component. (Front-end and Back-end)
-* Struggled to complete email verification and email authentication.
+* Struggled to complete email verification and email authentication on both the front-end and back-end.
 
 ## Backlog Refinement
 
