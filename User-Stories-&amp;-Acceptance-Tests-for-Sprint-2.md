@@ -1,6 +1,8 @@
 # User Stories
 
-
+## **AUDIO UPLOAD**
+As a registered end user, I want to be able to upload my audio file so that I can share my content with other users.
+Task: Create upload audio system so user can upload audio
 
 ## **USER COMMENTS** 
 As a registered end user, I want to be able to comment on any audio file so that I can share my thoughts with other users.
