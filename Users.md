@@ -1,14 +1,14 @@
 - **SPRINT 1**
-  - [[User Stories & Test Cases for Sprint 1]]
+  - [[User Stories & Acceptance Tests for Sprint 1]]
 
 - **SPRINT 2**
-  - [[User Stories & Test Cases for Sprint 2]]
+  - [[User Stories & Acceptance Tests for Sprint 2]]
 
 - **SPRINT 3**
-  - [[User Stories & Test Cases for Sprint 3]]
+  - [[User Stories & Acceptance Tests for Sprint 3]]
 
 - **SPRINT 4**
-  - [[User Stories & Test Cases for Sprint 4]]
+  - [[User Stories & Acceptance Tests for Sprint 4]]
 
 
 ## **LOGIN PAGE**
