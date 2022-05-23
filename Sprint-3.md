@@ -40,7 +40,7 @@ Sean Terespolsky:
 * Began creating preliminary Figma for the Upload and Comment Pages.
 
 Socrati Balassis:
-* 
+* Began writing user stories for Sprint 3
 
 ### Monday 16 May:
 
@@ -69,7 +69,7 @@ Sean Terespolsky:
 * Continued with Figma for this sprint.
 
 Socrati Balassis:
-* 
+* Looked into UML diagrams and what would be needed for the sprint
 
 ### Tuesday 17 May:
 
@@ -98,7 +98,7 @@ Sean Terespolsky:
 * Began researching into implementing a Live Chat Feature, finished with Figma for Upload and Comment Pages.
 
 Socrati Balassis:
-* 
+* Began Activity Diagrams for Sprint 3
 
 
 ### Wednesday 18 May:
@@ -128,7 +128,7 @@ Sean Terespolsky:
 * Continued with research into Live Chat, also looked at Github Wiki to see what we need for this sprint - in terms of documentation.
 
 Socrati Balassis:
-* 
+* Finished Activity Diagrams for Sprint 3
 
 
 ### Thursday 19 May:
@@ -160,7 +160,7 @@ Sean Terespolsky:
 * Found great back-end resources to assist Alan with PHP implementation for live chat, also finished the UML diagrams I was working on.
 
 Socrati Balassis:
-* 
+* Had other course commitments so only revised diagrams
 
 
 ### Friday 20 May:
@@ -195,7 +195,7 @@ Sean Terespolsky:
 * Realised that live chat is more of a Sprint 4 requirement and hence, carried on recording the documentation for Sprint 3 on Github repo.
 
 Socrati Balassis:
-* 
+* Wrote tests for other courses and began and finished Sequence diagrams for this sprint
 
 
 
@@ -220,6 +220,7 @@ Comments from client:
 * Tasks could have been split up more evenly.
 * Ran into CSS styling issues due to time constraints. Most time was spent debugging the logic of the Upload component. (Front-end and Back-end)
 * Struggled to complete email verification and email authentication on both the front-end and back-end.
+* Time constraint made it difficult but we managed to get good work done
 
 ## Backlog Refinement
 
