@@ -19,7 +19,7 @@ Alan Burke:
 * Researched unit testing with jest in react. Link: https://www.youtube.com/watch?v=3e1GHCA3GP0
 
 Alexandros Papademetriou:
-* 
+* Checked what diagrams we needed to complete for sprint 3
 
 Chad Rayd:
 * Looked into how to integrate circle ci with our project
@@ -48,7 +48,7 @@ Alan Burke:
 * Looked at the creation/insertion of comments with date and time of submission. Link: https://www.delftstack.com/howto/php/how-to-convert-datetime-to-string-in-php/
 
 Alexandros Papademetriou:
-* 
+* Researched how the like component would work 
 
 Chad Rayd:
 * Started coding the like component 
@@ -77,7 +77,7 @@ Alan Burke:
 * Created PHP script to upload an audio file/podcast.
 
 Alexandros Papademetriou:
-* 
+* Carried on trying to work on the like button
 
 Chad Rayd:
 * Carried on coding the like component
@@ -107,7 +107,7 @@ Alan Burke:
 * Looked into using composite primary key (podcast_id and user_id) to uniquely identify like instances.
 
 Alexandros Papademetriou:
-* 
+* Went over the different diagrams and what we needed to do
 
 Chad Rayd:
 * Finished coding the like component 
@@ -139,7 +139,7 @@ Alan Burke:
 * Created PHP script to like or unlike a particular podcast.
 
 Alexandros Papademetriou:
-* 
+* Researched and worked on the comment button
 
 Chad Rayd:
 * Started coding the comment component
@@ -174,7 +174,7 @@ Alan Burke:
 * Uploaded BUILD files to server.
 
 Alexandros Papademetriou:
-* 
+* Worked on the documentation needed for sprint 3
 
 Chad Rayd:
 * Finished coding the comment component
@@ -221,6 +221,7 @@ Comments from client:
 * Ran into CSS styling issues due to time constraints. Most time was spent debugging the logic of the Upload component. (Front-end and Back-end)
 * Struggled to complete email verification and email authentication on both the front-end and back-end.
 * Time constraint made it difficult but we managed to get good work done
+* Other course commitments and the short time frame of the sprint made it difficult to work continuously on the project
 
 ## Backlog Refinement
 
