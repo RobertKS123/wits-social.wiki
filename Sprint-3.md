@@ -25,7 +25,7 @@ Chad Rayd:
 * Looked into how to integrate circle ci with our project
 
 Hlamolo Mhlanga:
-*  
+* Researched how to write unit tests for react projects
 
 Malcolm:
 *
@@ -54,7 +54,7 @@ Chad Rayd:
 * Started coding the like component 
 
 Hlamolo Mhlanga:
-*  
+*  Researched about integration tests, jest and circleCI
 
 Malcolm:
 *
@@ -83,7 +83,7 @@ Chad Rayd:
 * Carried on coding the like component
 
 Hlamolo Mhlanga:
-*  
+*  coded a unit test for a simple javascript code 
 
 Malcolm:
 *
@@ -113,7 +113,7 @@ Chad Rayd:
 * Finished coding the like component 
 
 Hlamolo Mhlanga:
-*  
+*  used my code from yesterday to run tests from CircleCI
 
 Malcolm:
 *
@@ -145,7 +145,7 @@ Chad Rayd:
 * Started coding the comment component
 
 Hlamolo Mhlanga:
-*  
+*  Looked into a react testing crash course and also continued with writing simple unit tests.
 
 Malcolm:
 *
@@ -180,7 +180,7 @@ Chad Rayd:
 * Finished coding the comment component
 
 Hlamolo Mhlanga:
-*  
+*  Wrote unit tests for Sign up and sign in components.
 
 Malcolm:
 *
