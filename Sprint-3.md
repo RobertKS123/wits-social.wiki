@@ -157,7 +157,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* Found great back-end resources to assist Alan with PHP implementation for live chat.
+* Found great back-end resources to assist Alan with PHP implementation for live chat, also finished the UML diagrams I was working on.
 
 Socrati Balassis:
 * 
