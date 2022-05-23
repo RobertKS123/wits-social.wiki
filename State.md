@@ -5,6 +5,5 @@
 # Upload
 ![Upload State Diagram](https://user-images.githubusercontent.com/83950427/169778718-4d9cba89-75de-49a1-b9f8-53fd3b8ad89f.png)
 
-# Like & Commen
+# Like & Comment
 ![Like-Comment State Diagram](https://user-images.githubusercontent.com/83950427/169778731-2bdd43e1-66b0-495a-af9a-5254367ddf8b.png)
-t
