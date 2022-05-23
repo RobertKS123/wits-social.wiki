@@ -25,6 +25,9 @@ Task: Create comment box so users can upload and see comments of other users
 ## **LIKES**
 Given I am a registered end user, when I press the like button, then I can show support to other content creators and show what content interests me.
 
+## **MUTE/UNMUTE**
+Given I am a registered end user, when I press the mute button, then the audio will either mute or unmute.
+
 ## **PODCAST UPLOAD**
 Given I am a registered end user, when I upload podcasts, then I am able to share my content with other users.
 
