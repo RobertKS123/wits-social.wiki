@@ -34,7 +34,7 @@ Nyengerai Blessed:
 * Looked into how to send an email using PHP.
 
 Robert Schwarz:
-* 
+Started coding the Create/Upload page for podcasts 
 
 Sean Terespolsky:
 * Began creating preliminary Figma for the Upload and Comment Pages.
@@ -63,7 +63,7 @@ Nyengerai Blessed:
 * Looked into different ways to Authenticate an email using php.
 
 Robert Schwarz:
-* 
+Created the upload component and axios for uploading podcasts 
 
 Sean Terespolsky:
 * Continued with Figma for this sprint.
@@ -92,7 +92,7 @@ Nyengerai Blessed:
 * Decided on using a 5 digit code that will be sent to a user email in order to verify it.
 
 Robert Schwarz:
-* 
+Did the CSS for the upload page, helped with the Like component for the home page 
 
 Sean Terespolsky:
 * Began researching into implementing a Live Chat Feature, finished with Figma for Upload and Comment Pages.
@@ -122,7 +122,7 @@ Nyengerai Blessed:
 * Started working on the front end of the email authentication.
 
 Robert Schwarz:
-* 
+Started the validation for the the Create page
 
 Sean Terespolsky:
 * Continued with research into Live Chat, also looked at Github Wiki to see what we need for this sprint - in terms of documentation.
@@ -154,7 +154,7 @@ Nyengerai Blessed:
 * Continued working on the front end of the email authentication.
 
 Robert Schwarz:
-* 
+Completed the Validation for the podcast upload
 
 Sean Terespolsky:
 * Found great back-end resources to assist Alan with PHP implementation for live chat, also finished the UML diagrams I was working on.
@@ -189,7 +189,7 @@ Nyengerai Blessed:
 * found some resources with information on how to send an email from the server using php.
 
 Robert Schwarz:
-* 
+Completed the program merge and fixed some CSS that was bugged after the merge
 
 Sean Terespolsky:
 * Realised that live chat is more of a Sprint 4 requirement and hence, carried on recording the documentation for Sprint 3 on Github repo.
