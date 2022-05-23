@@ -5,5 +5,5 @@
 ![Use Case Diagram (Sprint 2)](https://user-images.githubusercontent.com/83950427/167370299-e4bb687d-58ff-4082-bced-e2786ab76ba2.png)
 
 ## Sprint 3 Use Case Diagram
-![Sprint 3 Use Case.pdf](https://github.com/RobertKS123/wits-social/files/8752768/Sprint.3.Use.Case.pdf)
+[Sprint 3 Use Case.pdf](https://github.com/RobertKS123/wits-social/files/8752768/Sprint.3.Use.Case.pdf)
 
