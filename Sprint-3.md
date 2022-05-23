@@ -37,7 +37,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began creating preliminary Figma for the Upload and Comment Pages.
 
 Socrati Balassis:
 * 
@@ -66,7 +66,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with Figma for this sprint.
 
 Socrati Balassis:
 * 
@@ -95,7 +95,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began researching into implementing a Live Chat Feature, finished with Figma for Upload and Comment Pages.
 
 Socrati Balassis:
 * 
@@ -125,7 +125,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with research into Live Chat, also looked at Github Wiki to see what we need for this sprint - in terms of documentation.
 
 Socrati Balassis:
 * 
@@ -157,7 +157,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Found great back-end resources to assist Alan with PHP implementation for live chat.
 
 Socrati Balassis:
 * 
@@ -192,7 +192,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Realised that live chat is more of a Sprint 4 requirement and hence, carried on recording the documentation for Sprint 3 on Github repo.
 
 Socrati Balassis:
 * 
