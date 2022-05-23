@@ -2,5 +2,5 @@
 ![Component Diagram](https://user-images.githubusercontent.com/83950427/162616089-4fc6315f-cef5-403d-8f1c-91d80cab558c.jpg)
 
 ## Component Diagram (Sprint 3)
-![Component Diagram drawio](https://user-images.githubusercontent.com/83950427/169796663-147556a1-b140-4c8b-8a72-31d2b713ee2d.png)
+![image](https://user-images.githubusercontent.com/83950427/169796760-b3353fb1-e295-4f4b-99e4-da647b69676c.png)
 
