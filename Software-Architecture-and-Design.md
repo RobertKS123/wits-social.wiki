@@ -81,7 +81,7 @@ The following segment gives an overview of the entire system to date (as of spri
 
 ![Sprint3_ERD](https://user-images.githubusercontent.com/85442911/169067977-6cdfe1ff-fcbd-4a6a-a377-f49b97f941bc.PNG)
 
-- The following ERD illustrates the finalized table structure for Sprint 4:
+- The following ERD illustrates the finalized table structure (with the additions required for direct messaging) for Sprint 4:
 
 ![Capture](https://user-images.githubusercontent.com/85442911/171181085-a49540d5-46cd-482e-bdc7-3469615cbeda.PNG)
 
