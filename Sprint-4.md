@@ -17,7 +17,7 @@ Requirements from the client:
 ### Tuesday 24 May:
 
 Alan Burke:
-* 
+* Added snapscroll effect to home screen.
 
 Alexandros Papademetriou:
 * 
@@ -46,7 +46,7 @@ Socrati Balassis:
 ### Wednesday 25 May:
 
 Alan Burke:
-* 
+* CSS changes on home screen for better rendering in mobile browsers.
 
 Alexandros Papademetriou:
 * 
@@ -75,7 +75,7 @@ Socrati Balassis:
 ### Thursday 26 May:
 
 Alan Burke:
-* 
+* Removed outline from comment div.
 
 Alexandros Papademetriou:
 * 
@@ -104,7 +104,7 @@ Socrati Balassis:
 ### Friday 27 May:
 
 Alan Burke:
-* 
+* Created table in database for direct messaging.
 
 Alexandros Papademetriou:
 * 
@@ -133,7 +133,7 @@ Socrati Balassis:
 ### Monday 30 May:
 
 Alan Burke:
-* 
+* Updated wiki page with new table structures.
 
 Alexandros Papademetriou:
 * 
@@ -162,7 +162,7 @@ Socrati Balassis:
 ### Tuesday 31 May:
 
 Alan Burke:
-* 
+* Created query to load inbox messages.
 
 Alexandros Papademetriou:
 * 
@@ -191,7 +191,7 @@ Socrati Balassis:
 ### Wednesday 1 June:
 
 Alan Burke:
-* 
+* Added PHP script to insert a DM record.
 
 Alexandros Papademetriou:
 * 
@@ -220,7 +220,7 @@ Socrati Balassis:
 ### Thursday 2 June:
 
 Alan Burke:
-* 
+* Added PHP script to fetch info for a specific sender and receiver for DM's.
 
 Alexandros Papademetriou:
 * 
@@ -249,7 +249,7 @@ Socrati Balassis:
 ### Friday 3 June:
 
 Alan Burke:
-* 
+* Created/uploaded build files to the server.
 
 Alexandros Papademetriou:
 * 
