@@ -1,4 +1,4 @@
-# USER STORIES
+# User Stories
 
 ## **ADD FIRST NAME AND LAST NAME**
 As a registered end user, I will change my first name and surname, so that people will know my actual details.
@@ -6,3 +6,4 @@ As a registered end user, I will change my first name and surname, so that peopl
 # USER ACCEPTANCE TESTS
 
 ## **ADD FIRST NAME AND LAST NAME**
+Given I am a registered end user, 
