@@ -20,7 +20,11 @@
 ![Capture](https://user-images.githubusercontent.com/85442911/169707851-3310b2e3-53c4-40c6-9444-95754bf46b73.PNG)
 
 # Messaging
+![message](https://user-images.githubusercontent.com/85442911/172069161-dc84e255-b6e1-4192-8d3c-2e53b666d424.PNG)
 
 # Logout
+![logout](https://user-images.githubusercontent.com/85442911/172069167-49800fa6-6384-442f-8f45-8bc03d6d501c.PNG)
 
 # Load Inbox
+![inbox](https://user-images.githubusercontent.com/85442911/172069169-8224509b-7c57-45cc-ab98-5e26f08adaee.PNG)
+
