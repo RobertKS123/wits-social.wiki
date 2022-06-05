@@ -41,7 +41,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Began thinking of user stories that were needed
 
 ### Wednesday 25 May:
 
@@ -70,7 +70,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Wrote first 2 user stories
 
 ### Thursday 26 May:
 
@@ -99,7 +99,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Looked into which new views we needed
 
 ### Friday 27 May:
 
@@ -128,7 +128,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Began drawing new views on draw.io
 
 ### Monday 30 May:
 
@@ -157,7 +157,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Wrote the remaining user stories
 
 ### Tuesday 31 May:
 
@@ -186,7 +186,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Checked up on the group if everyone was up to date with the work
 
 ### Wednesday 1 June:
 
@@ -215,7 +215,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Other commitments meant I didn't get much done
 
 ### Thursday 2 June:
 
@@ -244,7 +244,7 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Finished activity diagrams
 
 ### Friday 3 June:
 
@@ -273,10 +273,24 @@ Sean Terespolsky:
 * 
 
 Socrati Balassis:
-* 
+* Collected all scrum details and uploaded them to the wiki
 
 ## Sprint Review Meeting
 
+Date: 5 June 2022
+
+Platform: Microsoft
+
+Comments from client:
+* Really happy with the final product
+* Feels that adding DMs completes it as a social media platform
+* All requirements were met
+* Wishes that we take it further
+
 ## Sprint Retrospective Meeting
+* The group knew exactly what was needed from the start
+* Everyone was assigned a task and did what was needed
+
 
 ## Backlog Refinement
+All items in the backlog are now complete or not necessary anymore
