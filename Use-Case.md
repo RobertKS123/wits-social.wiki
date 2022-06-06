@@ -7,3 +7,6 @@
 ## Sprint 3 Use Case Diagram
 ![Use Case Diagram drawio (1)](https://user-images.githubusercontent.com/83950427/169798157-4ccb438d-1555-47b7-9a7f-02be055d0a15.png)
 
+## Sprint 4 Use Case Diagram
+![Use Case Diagram(Sprint 4)](https://user-images.githubusercontent.com/83950427/172094451-910f87fe-2dde-453d-9ab7-894f985f2dd7.png)
+
