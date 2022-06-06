@@ -76,6 +76,32 @@ The following segment gives an overview of the entire system to date (as of spri
 2. A description
 3. Either a mp3 file or wav file
 
+# SPRINT 4
+
+## Trending Page
+* This page displays all the podcasts on the database in a scrollable view with the podcasts with the most likes being displayed first.
+* Each podcast has:
+1. A title
+2. A description
+3. A user who uploaded the podcast
+4. A play button which allows the user to play, pause, fast-forward and rewind the podcast audio
+5. A comment box which displays all of the comments that are linked to each podcast as well as an insert box where a user can add a comment to a specific podcast
+6. A profile picture of the suer who uploaded the podcast
+7. A background image
+8. A like button
+* The user is able to scroll through all the podcasts and listen to each podcast and view all the comments associated with each podcast
+
+## Account Page
+* A LOGOUT button where a user is able to logout of the app
+
+## Inbox Page
+1. A search bar at the top where users are able to search for users to directly message them
+2. A view which displays all the usernames of the users which the current user is direct messaging
+3. In each conversation, it displays the previous conversation between the user and another user
+4. You are able to also post a new message in the conversation with the input box
+5. The conversation also displays the other user's username at the top of the page and profile picture between each line of the conversation 
+
+
 ## Database Structure
 - The following Entity Relationship Diagram gives a broad overview (as of Sprint 3) of how data will be structured within the MySQL Database:
 
