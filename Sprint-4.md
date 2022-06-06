@@ -23,7 +23,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Started coding the trending page
 
 Hlamolo Mhlanga:
 * 
@@ -52,7 +52,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding the trending page
 
 Hlamolo Mhlanga:
 * 
@@ -81,7 +81,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Fixed the like button
 
 Hlamolo Mhlanga:
 * 
@@ -110,7 +110,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Added code so that the app remembers if a user has previously liked a podcast
 
 Hlamolo Mhlanga:
 * 
@@ -139,7 +139,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Fixed some css with the podcast page
 
 Hlamolo Mhlanga:
 * 
@@ -168,7 +168,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Carried on coding trending page
 
 Hlamolo Mhlanga:
 * 
@@ -197,7 +197,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Finished coding the trending page
 
 Hlamolo Mhlanga:
 * 
@@ -226,7 +226,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Edited some css code to make app look more appealing 
 
 Hlamolo Mhlanga:
 * 
@@ -255,7 +255,7 @@ Alexandros Papademetriou:
 * 
 
 Chad Rayd:
-* 
+* Finished fixing some css issues that arose
 
 Hlamolo Mhlanga:
 * 
