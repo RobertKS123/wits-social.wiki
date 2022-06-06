@@ -20,7 +20,7 @@ Alan Burke:
 * Added snapscroll effect to home screen.
 
 Alexandros Papademetriou:
-* 
+* Researched how to do the trending page
 
 Chad Rayd:
 * Started coding the trending page
@@ -78,7 +78,7 @@ Alan Burke:
 * Removed outline from comment div.
 
 Alexandros Papademetriou:
-* 
+* Checked for what documents were needed for this sprint
 
 Chad Rayd:
 * Fixed the like button
@@ -107,7 +107,7 @@ Alan Burke:
 * Created table in database for direct messaging.
 
 Alexandros Papademetriou:
-* 
+* Carried on researching the trending page
 
 Chad Rayd:
 * Added code so that the app remembers if a user has previously liked a podcast
@@ -136,7 +136,7 @@ Alan Burke:
 * Updated wiki page with new table structures.
 
 Alexandros Papademetriou:
-* 
+* Wrote a test for another subject so I couldn't work properly
 
 Chad Rayd:
 * Fixed some css with the podcast page
@@ -165,7 +165,7 @@ Alan Burke:
 * Created query to load inbox messages.
 
 Alexandros Papademetriou:
-* 
+* Checked to see what views were needed
 
 Chad Rayd:
 * Carried on coding trending page
@@ -223,7 +223,7 @@ Alan Burke:
 * Added PHP script to fetch info for a specific sender and receiver for DM's.
 
 Alexandros Papademetriou:
-* 
+* Checked the wiki to see what else was needed 
 
 Chad Rayd:
 * Edited some css code to make app look more appealing 
@@ -252,7 +252,7 @@ Alan Burke:
 * Created/uploaded build files to the server.
 
 Alexandros Papademetriou:
-* 
+* Finished the user acceptance tests for the sprint
 
 Chad Rayd:
 * Finished fixing some css issues that arose
@@ -292,6 +292,7 @@ Comments from client:
 * Everyone was assigned a task and did what was needed.
 * We completed the requirements in a timely manner, which allowed us to address the aesthetics of the app.
 * Group worked well together and met relatively often.
+* Group communicated well and finished their respective tasks
 
 
 ## Backlog Refinement
