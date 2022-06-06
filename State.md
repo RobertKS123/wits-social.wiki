@@ -9,5 +9,5 @@
 ![Like-Comment State Diagram](https://user-images.githubusercontent.com/83950427/169778731-2bdd43e1-66b0-495a-af9a-5254367ddf8b.png)
 
 # Inbox
-![State Diagram (Inbox) drawio](https://user-images.githubusercontent.com/83950427/172124705-68d15f36-cbef-4277-bd05-ee97bed1d461.png)
+![State Diagram (Inbox) drawio](https://user-images.githubusercontent.com/83950427/172124819-7c31c4ec-5902-4d1e-8da1-f32be2c8852d.png)
 
