@@ -32,7 +32,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* started working on the front end of accout page
 
 Robert Schwarz:
 * 
@@ -61,7 +61,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* continued working on the account page
 
 Robert Schwarz:
 * 
@@ -90,7 +90,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* continued working on the account page
 
 Robert Schwarz:
 * 
@@ -119,7 +119,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* Looked on how to upload a picture using react.
 
 Robert Schwarz:
 * 
@@ -148,7 +148,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* couldn't do anything due to some unexpected events.
 
 Robert Schwarz:
 * 
@@ -177,7 +177,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* couldn't do anything due to some unexpected events.
 
 Robert Schwarz:
 * 
@@ -264,7 +264,7 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* 
+* continued working on the account component but couldn't finish
 
 Robert Schwarz:
 * 
