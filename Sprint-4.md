@@ -32,13 +32,13 @@ Malcolm:
 *
 
 Nyengerai Blessed:
-* started working on the front end of accout page
+* started working on the front end of account page
 
 Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began researching the relevant PHP scripts needed for this sprint.
 
 Socrati Balassis:
 * Began thinking of user stories that were needed
@@ -67,7 +67,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Worked on implementing PHP to search for a user.
 
 Socrati Balassis:
 * Wrote first 2 user stories
@@ -96,7 +96,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with User Search PHP script.
 
 Socrati Balassis:
 * Looked into which new views we needed
@@ -154,7 +154,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Finished Search User Script, began working on fetch messages script.
 
 Socrati Balassis:
 * Wrote the remaining user stories
@@ -183,7 +183,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with fetch messages script.
 
 Socrati Balassis:
 * Checked up on the group if everyone was up to date with the work
@@ -212,7 +212,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Finished with Fetch Messages PHP script.
 
 Socrati Balassis:
 * Other commitments meant I didn't get much done
@@ -241,7 +241,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Began looking at what else would be needed in the Wiki (documentation-wise).
 
 Socrati Balassis:
 * Finished activity diagrams
@@ -270,7 +270,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Finished Sequence, Use Case and Component Diagrams for this sprint.
 
 Socrati Balassis:
 * Collected all scrum details and uploaded them to the wiki
@@ -288,8 +288,10 @@ Comments from client:
 * Wishes that we take it further
 
 ## Sprint Retrospective Meeting
-* The group knew exactly what was needed from the start
-* Everyone was assigned a task and did what was needed
+* The group knew exactly what was needed from the start.
+* Everyone was assigned a task and did what was needed.
+* We completed the requirements in a timely manner, which allowed us to address the aesthetics of the app.
+* Group worked well together and met relatively often.
 
 
 ## Backlog Refinement
