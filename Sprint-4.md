@@ -125,7 +125,7 @@ Robert Schwarz:
 * 
 
 Sean Terespolsky:
-* 
+* Continued with work on Inbox PHP scripts.
 
 Socrati Balassis:
 * Began drawing new views on draw.io
