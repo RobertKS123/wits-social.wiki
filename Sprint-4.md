@@ -26,7 +26,7 @@ Chad Rayd:
 * Started coding the trending page
 
 Hlamolo Mhlanga:
-* 
+* researched unit testing and continous integration 
 
 Malcolm:
 *
@@ -55,7 +55,7 @@ Chad Rayd:
 * Carried on coding the trending page
 
 Hlamolo Mhlanga:
-* 
+* Carried on with research 
 
 Malcolm:
 *
@@ -84,7 +84,7 @@ Chad Rayd:
 * Fixed the like button
 
 Hlamolo Mhlanga:
-* 
+* Did research on jest.
 
 Malcolm:
 *
@@ -113,7 +113,7 @@ Chad Rayd:
 * Added code so that the app remembers if a user has previously liked a podcast
 
 Hlamolo Mhlanga:
-* 
+* Did research on react testing libraries 
 
 Malcolm:
 *
@@ -142,7 +142,7 @@ Chad Rayd:
 * Fixed some css with the podcast page
 
 Hlamolo Mhlanga:
-* 
+* Did research on enzyme.
 
 Malcolm:
 *
@@ -171,7 +171,7 @@ Chad Rayd:
 * Carried on coding trending page
 
 Hlamolo Mhlanga:
-* 
+* Started writing unit tests for demo applications 
 
 Malcolm:
 *
@@ -200,7 +200,7 @@ Chad Rayd:
 * Finished coding the trending page
 
 Hlamolo Mhlanga:
-* 
+* continued writing unit tests
 
 Malcolm:
 *
@@ -229,7 +229,7 @@ Chad Rayd:
 * Edited some css code to make app look more appealing 
 
 Hlamolo Mhlanga:
-* 
+* ran a few tests on wits social through react testing libraries.
 
 Malcolm:
 *
@@ -258,7 +258,7 @@ Chad Rayd:
 * Finished fixing some css issues that arose
 
 Hlamolo Mhlanga:
-* 
+* continued writing tests for wits social
 
 Malcolm:
 *
