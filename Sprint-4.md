@@ -35,7 +35,7 @@ Nyengerai Blessed:
 * started working on the front end of account page
 
 Robert Schwarz:
-* 
+* Did research into messaging systems
 
 Sean Terespolsky:
 * Began researching the relevant PHP scripts needed for this sprint.
@@ -64,7 +64,7 @@ Nyengerai Blessed:
 * continued working on the account page
 
 Robert Schwarz:
-* 
+* Designed the front end for the Inbox
 
 Sean Terespolsky:
 * Worked on implementing PHP to search for a user.
@@ -93,7 +93,7 @@ Nyengerai Blessed:
 * continued working on the account page
 
 Robert Schwarz:
-* 
+* Created the front end for the inbox
 
 Sean Terespolsky:
 * Continued with User Search PHP script.
@@ -122,7 +122,7 @@ Nyengerai Blessed:
 * Looked on how to upload a picture using react.
 
 Robert Schwarz:
-* 
+* Designed the front end for the chat page
 
 Sean Terespolsky:
 * Continued with work on Inbox PHP scripts.
@@ -151,7 +151,7 @@ Nyengerai Blessed:
 * couldn't do anything due to some unexpected events.
 
 Robert Schwarz:
-* 
+* Created the frontend for the Chat page
 
 Sean Terespolsky:
 * Finished Search User Script, began working on fetch messages script.
@@ -180,7 +180,7 @@ Nyengerai Blessed:
 * couldn't do anything due to some unexpected events.
 
 Robert Schwarz:
-* 
+* Did the CSS for the messaging system
 
 Sean Terespolsky:
 * Continued with fetch messages script.
@@ -209,7 +209,7 @@ Nyengerai Blessed:
 * 
 
 Robert Schwarz:
-* 
+* Finished the CSS for the messaging system
 
 Sean Terespolsky:
 * Finished with Fetch Messages PHP script.
@@ -238,7 +238,7 @@ Nyengerai Blessed:
 * 
 
 Robert Schwarz:
-* 
+* Re-did the CSS for the Comments
 
 Sean Terespolsky:
 * Began looking at what else would be needed in the Wiki (documentation-wise).
@@ -267,7 +267,7 @@ Nyengerai Blessed:
 * continued working on the account component but couldn't finish
 
 Robert Schwarz:
-* 
+* Small CSS fixes throughout the app + created release 
 
 Sean Terespolsky:
 * Finished Sequence, Use Case and Component Diagrams for this sprint.
